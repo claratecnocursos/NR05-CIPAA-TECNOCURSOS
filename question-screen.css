@@ -506,9 +506,9 @@
   flex-direction: column;
   position: relative;
   background:
-    radial-gradient(ellipse 72% 58% at 100% 0%, rgba(125, 211, 252, 0.7) 0%, transparent 44%),
-    radial-gradient(ellipse 58% 48% at 0% 100%, rgba(56, 189, 248, 0.55) 0%, transparent 52%),
-    linear-gradient(168deg, #0284c7 0%, #38bdf8 48%, #7dd3fc 100%);
+    radial-gradient(ellipse 72% 58% at 100% 0%, rgba(14, 165, 233, 0.38) 0%, transparent 44%),
+    radial-gradient(ellipse 58% 48% at 0% 100%, rgba(8, 47, 73, 0.55) 0%, transparent 52%),
+    linear-gradient(168deg, #0c4a6e 0%, #0369a1 48%, #0284c7 100%);
   color: #fff;
   font-family: var(--qs-font-b);
   overflow: hidden;
@@ -2233,7 +2233,11 @@ html.qs-dark .qs-bans-note {
   border-radius: 50%;
   border: 2px solid rgba(0, 187, 249, 0.55);
   background: rgba(0, 187, 249, 0.12);
-  font-size: 36px;
+  font-family: var(--qs-font-h);
+  font-size: 1.65rem;
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  color: #0369a1;
   line-height: 1;
   box-shadow: 0 8px 18px rgba(0, 187, 249, 0.18);
 }
@@ -2304,6 +2308,7 @@ html.qs-dark .qs-devices-card {
   box-shadow: none;
 }
 html.qs-dark .qs-devices-card p { color: rgba(255, 255, 255, 0.78); }
+html.qs-dark .qs-devices-ico { color: #7dd3fc; }
 html.qs-dark .qs-devices-arrow { background: #2a2a32; color: #fff; }
 html.qs-dark .qs-devices-dot { background: #3a3a44; }
 

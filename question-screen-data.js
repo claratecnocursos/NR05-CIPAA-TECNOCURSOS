@@ -1,10 +1,11 @@
 /**
- * Conteúdo — NR 11 Empilhadeira Retrátil (vídeos + páginas + games)
- * Tipos: cover | video | content | quiz-intro | question | sort | console | finale
+ * Conteúdo — NR 05 CIPA (roteiro de 4 módulos)
+ * Tipos: cover | video | content | quiz-intro | question | sort | order | finale
+ * Vídeos ainda sem player: a tela mostra o roteiro e libera o avanço.
  */
 window.QUESTION_SCREEN_SESSION = {
   meta: {
-    title: "NR 11 — Empilhadeira Retrátil",
+    title: "NR 05 — CIPA",
     brand: "TecnoCursos",
     musicSrc: "musica/musica_foco.mp3"
   },
@@ -12,196 +13,296 @@ window.QUESTION_SCREEN_SESSION = {
     /* ═══════════════ MÓDULO 1 ═══════════════ */
     {
       id: 1,
-      title: "Introdução à NR 11, Responsabilidades e Aspectos Legais",
-      objective: "Apresentar a NR 11, a qualificação do operador, o cartão de identificação, o direito de recusa e as responsabilidades legais.",
+      title: "A CIPA e o seu funcionamento",
+      objective: "O que é a CIPA, por que prevenir, como se comunicar, as normas, as atribuições, as verificações, a eleição, o mandato e as reuniões.",
       titleUnlock: {
-        title: "BASE LEGAL CONCLUÍDA",
-        body: "Você revisou a NR 11, a qualificação e as responsabilidades do operador.",
+        title: "COMISSÃO EM ORDEM",
+        body: "Você revisou o papel da CIPA, a comunicação, as atribuições e as regras de eleição e reunião.",
         icon: "✓"
       },
       screens: [
         {
-          id: "nr11-m1-capa",
+          id: "nr05-m1-capa",
           type: "cover",
-          image: "assets/fotos/capa-modulo1.png",
-          imageAlt: "Capa do módulo 1",
-          title: "Módulo 1 — Introdução à NR 11, Responsabilidades e Aspectos Legais",
-          subtitle: "Norma, qualificação, cartão de identificação e aspectos legais.",
-          transcript: "Início do Módulo 1. Introdução à NR 11, Responsabilidades e Aspectos Legais. Neste módulo você vai revisar a norma, a qualificação do operador, o cartão de identificação e os aspectos legais da operação."
+          image: "assets/fotos/capa.png",
+          imageAlt: "Ambiente de trabalho",
+          title: "Módulo 1 — A CIPA e o seu funcionamento",
+          subtitle: "A comissão, a comunicação, as normas, a eleição e as reuniões.",
+          transcript: "Início do Módulo 1. A CIPA e o seu funcionamento. Neste módulo você vai ver o que é a CIPA, por que prevenir, como se comunicar, as normas, as atribuições, a verificação de segurança, a eleição, o mandato e as reuniões."
         },
         {
-          id: "nr11-m1-bemvindo",
+          id: "nr05-m1-v-abertura",
           type: "video",
           kicker: "Vídeo",
-          title: "Bem-vindo ao Treinamento — Empilhadeira Retrátil",
-          playerId: "panda-e4a578a8-7615-4237-8ff8-77888a0a3711",
-          embed: "https://player-vz-d35edf2a-8e7.tv.pandavideo.com.br/embed/?v=e4a578a8-7615-4237-8ff8-77888a0a3711",
-          transcript: "Vídeo. Bem-vindo ao Treinamento de Empilhadeira Retrátil. Introdução à NR 11, Responsabilidades e Aspectos Legais. Assista ao vídeo de boas-vindas. Avance quando concluir."
+          title: "Abertura: o que é a CIPA",
+          playerId: "panda-0af963f7-b967-41b9-9af4-3a76fce97442",
+          embed: "https://player-vz-d35edf2a-8e7.tv.pandavideo.com.br/embed/?v=0af963f7-b967-41b9-9af4-3a76fce97442",
+          scene: "O instrutor apresenta a CIPA na área de produção",
+          brief: "A CIPA reúne representantes do empregador e dos empregados, em número igual, para prevenir acidentes e doenças do trabalho.",
+          transcript: "O que segurança significa para você? Guarde a sua resposta: ela é o ponto de partida deste treinamento. Este é o treinamento da NR cinco, a CIPA: Comissão Interna de Prevenção de Acidentes e de Assédio. Ela reúne representantes do empregador e dos empregados, em número igual, com titulares e suplentes. O objetivo é prevenir acidentes e doenças do trabalho, tornando o trabalho compatível com a preservação da vida e a promoção da saúde. O cipeiro investiga e combate condições inseguras, insalubres, perigosas e irregulares, e propõe melhorias. Espera-se que ele seja proativo, pontual, responsável e com espírito de equipe."
         },
         {
-          id: "nr11-m1-norma",
-          type: "video",
-          kicker: "Vídeo",
-          title: "A Norma NR 11 e os Equipamentos Motorizados",
-          playerId: "panda-8f6e75fa-20ae-4236-9c3f-82b91817d6cf",
-          embed: "https://player-vz-d35edf2a-8e7.tv.pandavideo.com.br/embed/?v=8f6e75fa-20ae-4236-9c3f-82b91817d6cf",
-          transcript: "Vídeo. A Norma NR 11 e os Equipamentos Motorizados. Introdução à NR 11, Responsabilidades e Aspectos Legais. Assista ao vídeo sobre a NR 11 e os equipamentos motorizados. Avance quando concluir."
-        },
-        {
-          id: "nr11-m1-qualificacao",
-          type: "video",
-          kicker: "Vídeo",
-          title: "Qualificação e o Cartão de Identificação",
-          playerId: "panda-971ba1f6-fc6e-438c-9433-7ca8d7788c42",
-          embed: "https://player-vz-d35edf2a-8e7.tv.pandavideo.com.br/embed/?v=971ba1f6-fc6e-438c-9433-7ca8d7788c42",
-          transcript: "Vídeo. Qualificação e o Cartão de Identificação. Introdução à NR 11, Responsabilidades e Aspectos Legais. Assista ao vídeo sobre a qualificação do operador e o cartão de identificação. Avance quando concluir."
-        },
-        {
-          id: "nr11-m1-cartao",
+          id: "nr05-m1-topicos",
           type: "content",
-          layout: "idcard",
-          kicker: "CARTÃO DE IDENTIFICAÇÃO",
-          title: "O Cartão de Identificação",
-          paragraphs: [
-            "Após comprovar aptidão em **avaliações médicas frequentes**, o operador recebe um cartão com **nome, foto e tipo sanguíneo**, que deve ficar **visível** durante todo o expediente.",
-            "A validade é de apenas **um ano**, exigindo novo exame para renovar. Sem o cartão válido e visível, a **operação fica suspensa**."
+          layout: "devices",
+          kicker: "O treinamento",
+          title: "O que o treinamento cobre",
+          accent: "cobre",
+          body: "Oito tópicos. Passe o cartão para ver cada um.",
+          items: [
+            { icon: "C", title: "Organização da CIPA", text: "A comissão, as atribuições e o que a norma espera de cada membro." },
+            { icon: "H", title: "Higiene e prevenção", text: "Princípios de higiene do trabalho e as medidas que evitam o risco." },
+            { icon: "A", title: "Ambiente e processo", text: "Estudo do local, das condições de trabalho e dos riscos da produção." },
+            { icon: "S", title: "Acidentes e doenças", text: "Noções do que é acidente, doença profissional e doença do trabalho." },
+            { icon: "L", title: "Legislação de SST", text: "O que a lei trabalhista e a Previdência dizem sobre saúde e segurança." },
+            { icon: "I", title: "Investigação", text: "Como analisar o acidente até a causa, sem procurar culpado." },
+            { icon: "R", title: "Assédio e inclusão", text: "Como reconhecer o assédio e incluir pessoas com deficiência." },
+            { icon: "F", title: "Incêndio", text: "Prevenção e combate a incêndio, item do índice do material." }
           ],
-          card: {
-            name: "Jose Carlos",
-            role: "Operador Autorizado",
-            photo: "img/3x4.png",
-            logo: "img/NOVA LOGO TECNOCURSOS 1.png",
-            fields: [
-              { label: "Chapa", value: "23078" },
-              { label: "Setor", value: "Expedição" },
-              { label: "Tipo Sanguíneo", value: "O+" },
-              { label: "Validade", value: "08/2027", tone: "alert" }
-            ]
-          },
-          transcript: "O Cartão de Identificação. Após comprovar aptidão em avaliações médicas frequentes, o operador recebe um cartão com nome, foto e tipo sanguíneo, que deve ficar visível durante todo o expediente. A validade é de apenas um ano, exigindo novo exame para renovar. Sem o cartão válido e visível, a operação fica suspensa."
+          transcript: "O que o treinamento cobre. Um: organização da CIPA. Dois: higiene do trabalho e prevenção de riscos. Três: estudo do ambiente e dos riscos do processo. Quatro: acidentes e doenças do trabalho. Cinco: legislação trabalhista e previdenciária. Seis: investigação de acidentes. Sete: assédio e inclusão. Oito: prevenção e combate a incêndio."
         },
         {
-          id: "nr11-m1-recusa",
-          type: "video",
-          kicker: "Vídeo",
-          title: "Responsabilidades do Operador e o Direito de Recusa",
-          playerId: "panda-1d7160d9-1f83-4233-bc27-b9e22929beae",
-          embed: "https://player-vz-d35edf2a-8e7.tv.pandavideo.com.br/embed/?v=1d7160d9-1f83-4233-bc27-b9e22929beae",
-          transcript: "Vídeo. Responsabilidades do Operador e o Direito de Recusa. Introdução à NR 11, Responsabilidades e Aspectos Legais. Assista ao vídeo sobre as responsabilidades do operador e o direito de recusa. Avance quando concluir."
-        },
-        {
-          id: "nr11-m1-civil",
+          id: "nr05-m1-sigla",
           type: "content",
           layout: "defs",
-          kicker: "Código Penal",
-          title: "Responsabilidade Civil e Criminal",
-          body: "Ninguém se escusa de cumprir a lei alegando que não a conhece.",
+          kicker: "A sigla",
+          title: "CIPA, letra por letra",
+          body: "A NR 5 mantém CIPA: Comissão Interna de Prevenção de Acidentes e de Assédio.",
           items: [
-            {
-              tag: "Art. 132",
-              metric: "3m–1a",
-              title: "Expor a vida ou a saúde de outrem",
-              text: "Pena de três meses a um ano de detenção. Aumenta em um terço se resultar de inobservância de regra técnica, deixar de prestar socorro ou fugir."
-            },
-            {
-              tag: "Art. 129",
-              metric: "2m–1a",
-              title: "Lesão corporal",
-              text: "Detenção de dois meses a um ano, com o mesmo aumento de um terço pela inobservância de regra técnica."
-            }
+            { tag: "Letra", metric: "C", title: "Comissão", text: "Empregador e empregados, em número igual, para prevenir acidentes e doenças." },
+            { tag: "Letra", metric: "I", title: "Interna", text: "O campo de atuação é a própria empresa." },
+            { tag: "Letra", metric: "P", title: "Prevenção", text: "Antecipar o risco, com proatividade e trabalho correto." },
+            { tag: "Letra", metric: "A", title: "Acidentes", text: "Ocorrência inesperada que causa dano, perda de tempo ou lesão." },
+            { tag: "Letra", metric: "A", title: "Assédio", text: "Verbal, físico ou psicológico: humilha e viola direitos." }
           ],
-          transcript: "Responsabilidade Civil e Criminal. Ninguém se escusa de cumprir a lei, alegando que não a conhece. Artigo 132 do Código Penal: expor a vida ou a saúde de outrem. Pena de três meses a um ano de detenção. A pena aumenta em um terço se o crime resultar de inobservância de regra técnica de profissão, ou se o operador deixar de prestar socorro, ou fugir para evitar prisão em flagrante. Artigo 129: lesão corporal. Detenção de dois meses a um ano, com o mesmo aumento de um terço pela inobservância de regra técnica."
+          transcript: "CIPA, letra por letra. C de Comissão: representantes do empregador e dos empregados. I de Interna: o campo de atuação é a própria empresa. P de Prevenção: antecipar o risco. A de Acidentes: ocorrência inesperada que causa dano, perda de tempo ou lesão. A de Assédio: verbal, físico ou psicológico."
         },
         {
-          id: "nr11-m1-sancoes",
+          id: "nr05-m1-v-prevenir",
+          type: "video",
+          kicker: "Vídeo",
+          title: "Por que prevenir e como se comunicar",
+          playerId: "panda-5b3c2e24-2edd-4390-bb77-1c18991b9a06",
+          embed: "https://player-vz-d35edf2a-8e7.tv.pandavideo.com.br/embed/?v=5b3c2e24-2edd-4390-bb77-1c18991b9a06",
+          scene: "Causas de acidentes e uma conversa de segurança",
+          brief: "A ação corretiva repara o dano. A prevenção evita o fato. A CIPA só previne quando a mensagem é recebida e compreendida.",
+          transcript: "Segundo o Observatório Digital de Saúde e Segurança do Trabalho, as principais causas de acidentes no Brasil são quedas em altura, ferramentas inadequadas, movimentos repetitivos, choques elétricos e o não uso de EPI. A ação corretiva repara o dano depois que ele acontece. A prevenção evita ou retarda o fato indesejado. Para prevenir, a CIPA precisa se comunicar bem: construir pontes, e não muros. Descreva sem julgar, escolha o melhor momento e seja específico. Reaja às ideias, e não às pessoas. Observe sem avaliar, respeite os sentimentos, entenda a necessidade e deixe o objetivo claro."
+        },
+        {
+          id: "nr05-m1-comunicacao",
+          type: "content",
+          layout: "roles",
+          kicker: "Comunicação",
+          title: "Seis cuidados da conversa",
+          body: "E quatro componentes: observar sem avaliar, respeitar o sentimento, entender a necessidade e deixar o objetivo claro.",
+          items: [
+            { metric: "01", tag: "Cuidado", title: "Descreva, não avalie", text: "Sem julgamento, a outra pessoa não se defende." },
+            { metric: "02", tag: "Cuidado", title: "Escolha o momento", text: "Quanto mais perto da ocorrência, melhor a conversa." },
+            { metric: "03", tag: "Cuidado", title: "Seja específico", text: "Fale do que pode mudar. Evite generalizar." },
+            { metric: "04", tag: "Cuidado", title: "Ideias, não pessoas", text: "Reaja ao que foi dito, e não a quem disse." },
+            { metric: "05", tag: "Cuidado", title: "Bom para os dois", text: "Olhe a sua necessidade e a da outra pessoa." },
+            { metric: "06", tag: "Cuidado", title: "Cuide do emocional", text: "Se algo abalar, espere antes de responder." }
+          ],
+          transcript: "Comunicação. Descreva, não avalie. Escolha o melhor momento. Especifique, não generalize. Reaja às ideias, e não às pessoas. Analise as necessidades dos dois. Cuide do emocional. Os componentes são observar sem avaliar, respeitar os sentimentos, entender a necessidade e deixar o objetivo claro."
+        },
+        {
+          id: "nr05-m1-v-normas",
+          type: "video",
+          kicker: "Vídeo",
+          title: "As normas e as atribuições da CIPA",
+          playerId: "panda-371020d4-d556-44eb-aa8b-35903badbe0a",
+          embed: "https://player-vz-d35edf2a-8e7.tv.pandavideo.com.br/embed/?v=371020d4-d556-44eb-aa8b-35903badbe0a",
+          scene: "Verificação na produção e área isolada",
+          brief: "A CIPA divulga as normas, acompanha os riscos, participa da análise de acidentes e propõe a interrupção em risco grave e iminente.",
+          transcript: "As Normas Regulamentadoras valem para empresas e órgãos públicos com empregados regidos pela CLT. A NR um traz as regras gerais. A NR cinco trata da CIPA. A comissão divulga as normas e as cláusulas de segurança, acompanha a identificação de perigos e verifica os ambientes. Participa da análise das causas e avalia, com o SESMT, o impacto de mudanças no processo. Em risco grave e iminente, propõe a análise e, se preciso, a interrupção da atividade. Colabora com o PCMSO, da NR sete, e com o PGR, e divulga as informações a todos, inclusive aos terceirizados."
+        },
+        {
+          id: "nr05-m1-normas",
           type: "content",
           layout: "defs",
-          kicker: "Sanções",
-          title: "Sanções Penais, Trabalhistas e Civis",
-          body: "As consequências de uma operação insegura vão além do acidente: envolvem pena criminal, demissão e reparação civil.",
+          kicker: "Normas",
+          title: "Onde as NRs valem",
+          body: "Empresas e órgãos públicos, com empregados pela CLT. A informação chega a todos, inclusive terceirizados.",
           items: [
-            {
-              tag: "Penal",
-              metric: "1–3a",
-              title: "Homicídio culposo",
-              text: "Morte sem intenção. Detenção de 1 a 3 anos, com aumento de 1/3 se resultar de inobservância de regra técnica."
-            },
-            {
-              tag: "Penal",
-              metric: "6–20a",
-              title: "Homicídio doloso",
-              text: "Morte com intenção. Reclusão de 6 a 20 anos, também com aumento de 1/3 nas mesmas hipóteses."
-            },
-            {
-              tag: "CLT 482",
-              metric: "JC",
-              title: "Sanção trabalhista",
-              text: "Ato faltoso: advertência oral ou escrita e, por reincidência, demissão por justa causa."
-            },
-            {
-              tag: "CC 159",
-              metric: "R$",
-              title: "Responsabilidade civil",
-              text: "Quem, por ação ou omissão, negligência ou imprudência, causar prejuízo a outrem, deve reparar os danos."
-            }
+            { tag: "Base", metric: "NR 1", title: "Regras gerais", text: "Obrigatoriedade, responsabilidades e os conceitos de saúde e segurança." },
+            { tag: "Comissão", metric: "NR 5", title: "A CIPA", text: "Texto atual pela Portaria MTP 422/2021." },
+            { tag: "Saúde", metric: "NR 7", title: "PCMSO", text: "Exames admissional, periódico, retorno, mudança de função e demissional." },
+            { tag: "Riscos", metric: "PGR", title: "Gerenciar o risco", text: "Avaliar, tratar, monitorar, registrar e relatar. Também está na NR 1." }
           ],
-          transcript: "Sanções Penais, Trabalhistas e Civis. Homicídio culposo: morte do acidentado sem intenção. Detenção de um a três anos, com aumento de um terço se resultar de inobservância de regra técnica de profissão. Homicídio doloso: morte com intenção. Reclusão de seis a vinte anos, também com aumento de um terço nas mesmas hipóteses, inclusive deixar de prestar socorro ou fugir. Na CLT, artigo 482: o ato faltoso permite advertência oral ou escrita e, por reincidência, demissão por justa causa. No Código Civil, artigo 159: quem, por ação ou omissão voluntária, negligência ou imprudência, causar prejuízo a outrem, fica obrigado a reparar os danos."
+          transcript: "As Normas Regulamentadoras valem para empresas e órgãos públicos com empregados pela CLT. A NR um traz as regras gerais. A NR cinco trata da CIPA. A NR sete é o PCMSO. O PGR, na NR um, gerencia os riscos. A informação de segurança chega a todos, inclusive aos terceirizados."
         },
         {
-          id: "nr11-m1-quiz-intro",
+          id: "nr05-m1-v-plano",
+          type: "video",
+          kicker: "Vídeo",
+          title: "Plano de trabalho, cargos e SIPAT",
+          playerId: "panda-374e582e-2106-4902-b45e-ecfaa1735826",
+          embed: "https://player-vz-d35edf2a-8e7.tv.pandavideo.com.br/embed/?v=374e582e-2106-4902-b45e-ecfaa1735826",
+          scene: "Organograma da comissão e a SIPAT",
+          brief: "O plano organiza a prevenção. Presidente e vice coordenam. A SIPAT acontece todo ano, com o SESMT.",
+          transcript: "O plano de trabalho organiza a ação preventiva: ações, objetivos, local, datas, responsáveis e a prioridade de cada risco. A empresa deve dar meios e tempo para cumprir o plano. O presidente convoca e coordena as reuniões. O vice executa o que lhe é delegado e substitui o presidente. Juntos, coordenam, delegam, divulgam as decisões e formam a comissão eleitoral. Os demais membros levantam riscos, fazem verificações e participam das campanhas e da SIPAT. A Semana Interna de Prevenção de Acidentes do Trabalho é feita todo ano, com o SESMT, e informa sobre segurança no trabalho e em casa."
+        },
+        {
+          id: "nr05-m1-v-verificacao",
+          type: "video",
+          kicker: "Vídeo",
+          title: "Verificação de segurança",
+          playerId: "panda-eb8cd2dc-40c8-40d4-bf58-96eba3e0f7e1",
+          embed: "https://player-vz-d35edf2a-8e7.tv.pandavideo.com.br/embed/?v=eb8cd2dc-40c8-40d4-bf58-96eba3e0f7e1",
+          scene: "O ciclo da verificação: observar até acompanhar",
+          brief: "A norma não define a periodicidade. A comissão observa, registra, analisa, prioriza, implanta e acompanha.",
+          transcript: "A verificação de segurança é uma lista para avaliar procedimentos, locais, equipamentos e condutas, com observação cuidadosa e imparcial. Ela mostra os acidentes mais frequentes, as causas, a gravidade e o setor que precisa de mais atenção. A norma não define a periodicidade: quem decide é a comissão. A verificação pode ser geral, parcial, de rotina ou periódica. O passo a passo é observar, registrar em ficha padrão, analisar os riscos, definir prioridades, implantar as ações e acompanhar os prazos nas reuniões."
+        },
+        {
+          id: "nr05-m1-tipos",
+          type: "content",
+          layout: "defs",
+          kicker: "Verificação",
+          title: "Quatro jeitos de verificar",
+          body: "Olhe o método de trabalho, máquinas e ferramentas, e se EPI, EPC e procedimentos funcionam.",
+          items: [
+            { tag: "Geral", metric: "01", title: "Todas as áreas", text: "Nos intervalos que a própria comissão marcou no plano." },
+            { tag: "Parcial", metric: "02", title: "Setor com problema", text: "Onde já houve acidente. A análise é mais detalhada." },
+            { tag: "Rotina", metric: "03", title: "O dia a dia", text: "Para pegar o problema que se repete na operação." },
+            { tag: "Periódica", metric: "04", title: "Data marcada", text: "Local e intervalo combinados, com regularidade." }
+          ],
+          transcript: "Tipos de verificação. Geral, em todas as áreas, nos intervalos do plano. Parcial, nos setores com problema ou histórico de acidentes. De rotina, no dia a dia. Periódica, com data e local marcados. Avalie o método de trabalho, os riscos ambientais e se EPI, EPC e procedimentos estão funcionando."
+        },
+        {
+          id: "nr05-m1-v-eleicao",
+          type: "video",
+          kicker: "Vídeo",
+          title: "Eleição, mandato e reuniões",
+          playerId: "panda-2e359957-d96e-4a35-ae2d-167b64d78ed1",
+          embed: "https://player-vz-d35edf2a-8e7.tv.pandavideo.com.br/embed/?v=2e359957-d96e-4a35-ae2d-167b64d78ed1",
+          scene: "Votação secreta e a reunião mensal",
+          brief: "Os empregados elegem em votação secreta. O mandato é de um ano, com uma reeleição. A reunião ordinária é mensal.",
+          transcript: "A CIPA é constituída por estabelecimento, conforme o Quadro I da NR cinco. Sem enquadramento e sem SESMT, a empresa nomeia um empregado para apoiar a prevenção. Os representantes dos empregados são eleitos em votação secreta. A empresa indica o presidente, e os eleitos escolhem o vice entre os titulares. O mandato é de um ano, com uma reeleição, e a eleição é convocada sessenta dias antes do fim. O eleito não pode ser dispensado sem justa causa, da candidatura até um ano após o mandato. As reuniões ordinárias são mensais, com ata. Há reunião extraordinária em acidente grave ou fatal, ou a pedido de uma das representações. Quem falta a mais de quatro reuniões sem justificativa perde o mandato."
+        },
+        {
+          id: "nr05-m1-regras",
+          type: "content",
+          layout: "devices",
+          kicker: "Regras",
+          title: "Eleição, mandato e reuniões",
+          accent: "reuniões",
+          body: "Passe os cartões. Cada um fecha uma regra da comissão.",
+          items: [
+            { icon: "1º", title: "Quem assume a vaga", text: "Os mais votados. No empate, fica quem tem mais tempo no estabelecimento." },
+            { icon: "=", title: "Paridade", text: "Para cada eleito, a empresa indica um representante. O indicado pode ser reconduzido." },
+            { icon: "S", title: "O sindicato fica sabendo", text: "A empresa avisa o início da eleição com antecedência. Presidente e vice formam a comissão eleitoral." },
+            { icon: "5", title: "Documentos por 5 anos", text: "A papelada da eleição fica guardada por no mínimo cinco anos." },
+            { icon: "1", title: "O mandato se cumpre", text: "A CIPA não encolhe nem acaba antes do fim, salvo se o estabelecimento encerrar." },
+            { icon: "2d", title: "Vaga aberta", text: "Suplente pela ordem da ata. Presidente, em dois dias úteis, pela empresa. Vice, pelos titulares." },
+            { icon: "Ata", title: "Reunião mensal", text: "De preferência presencial, com ata para todos. Mais de quatro faltas sem justificativa: perde o mandato." },
+            { icon: "+", title: "Contratada no local", text: "Quem atua no mesmo estabelecimento é convidado para as reuniões da CIPA." }
+          ],
+          transcript: "Eleição, mandato e reuniões. Os mais votados assumem as vagas. No empate, fica quem tem mais tempo na empresa. Há paridade: um indicado do empregador para cada eleito. O mandato é de um ano, com uma reeleição. A reunião ordinária é mensal. Mais de quatro faltas sem justificativa fazem perder o mandato. Contratadas que atuam no local participam das reuniões."
+        },
+        {
+          id: "nr05-m1-vf-intro",
           type: "quiz-intro",
-          title: "Desafio do Módulo 1",
-          body: "Responda <strong>3 perguntas</strong> sobre carga máxima, validade do cartão e o objetivo do treinamento. Acerte no mínimo <strong>2</strong> para avançar.",
+          icon: "✓",
+          title: "Verdadeiro ou falso",
+          body: "Quatro frases sobre a CIPA. Decida se cada uma é <strong>verdadeira</strong> ou <strong>falsa</strong>. Acerte no mínimo <strong>3</strong>.",
+          count: 1,
+          minCorrect: 3,
+          transcript: "Verdadeiro ou falso do módulo 1. Quatro frases sobre a CIPA. Decida se cada uma é verdadeira ou falsa. Acerte no mínimo três."
+        },
+        {
+          id: "nr05-m1-vf",
+          type: "sort",
+          vf: true,
+          time: 50,
+          title: "Verdadeiro ou falso · a CIPA",
+          body: "Leia a frase e escolha. Acerte no mínimo 3 de 4.",
+          minCorrect: 3,
+          left: { id: "falso", label: "Falso", icon: "F" },
+          right: { id: "verdadeiro", label: "Verdadeiro", icon: "V" },
+          items: [
+            {
+              text: "A CIPA reúne representantes do empregador e dos empregados em número igual.",
+              bin: "verdadeiro",
+              hint: "Há paridade: titulares e suplentes dos dois lados."
+            },
+            {
+              text: "A reunião ordinária da CIPA acontece só durante a SIPAT.",
+              bin: "falso",
+              hint: "A ordinária é mensal. A SIPAT é a semana interna, uma vez por ano."
+            },
+            {
+              text: "Quem falta a mais de quatro reuniões sem justificativa perde o mandato.",
+              bin: "verdadeiro",
+              hint: "Mais de quatro faltas sem justificativa encerra o mandato."
+            },
+            {
+              text: "A CIPA pode ser desativada no meio do mandato, mesmo com a empresa em atividade.",
+              bin: "falso",
+              hint: "Ela só pode acabar antes do mandato se o estabelecimento encerrar as atividades."
+            }
+          ],
+          transcript: "Verdadeiro ou falso. A CIPA reúne empregador e empregados em número igual: verdadeiro. A reunião ordinária só na SIPAT: falso, ela é mensal. Mais de quatro faltas sem justificativa perde o mandato: verdadeiro. Desativar a CIPA no meio do mandato com a empresa funcionando: falso."
+        },
+        {
+          id: "nr05-m1-quiz",
+          type: "quiz-intro",
+          icon: "⏱️",
+          title: "Contra o Relógio · a CIPA",
+          body: "Três perguntas sobre a sigla, o presidente e o mandato. Cada uma tem <strong>15 segundos</strong>. Acerte no mínimo <strong>2</strong> para avançar.",
           count: 3,
           minCorrect: 2,
-          transcript: "Desafio do módulo 1. Responda três perguntas sobre carga máxima, validade do cartão e o objetivo do treinamento. Acerte no mínimo duas para avançar."
+          transcript: "Contra o Relógio do módulo 1. Três perguntas sobre a sigla, o presidente e o mandato. Cada uma tem quinze segundos. Acerte no mínimo duas para avançar."
         },
         {
-          id: "nr11-m1-q1",
+          id: "nr05-m1-q1",
           type: "question",
-          question: "De acordo com a NR 11, o que deve ser indicado de forma visível em todo equipamento de transporte de materiais?",
-          image: "assets/fotos/p1m1.png",
-          imageAlt: "Placa de carga máxima na empilhadeira",
-          imageFit: "contain",
-          imagePosition: "center 22%",
+          time: 15,
+          question: "O que significa a sigla CIPA?",
+          image: "assets/fotos/capa.png",
+          imageAlt: "Ambiente de trabalho",
+          imageFit: "cover",
           alternatives: [
-            { text: "A data do próximo exame médico obrigatório do operador." },
-            { text: "A carga máxima de trabalho permitida (limite que nunca deve ser ultrapassado).", correct: true },
-            { text: "O nome completo do fabricante e a cor da máquina." }
+            { text: "Comissão Interna de Proteção de Acidentes e Assédio" },
+            { text: "Comissão Interna de Prevenção de Acidentes e de Assédio", correct: true },
+            { text: "Comitê Interno de Prevenção de Acidentes e Assédio" },
+            { text: "Centro Interno de Proteção ao Assalariado" }
           ],
-          explanation: "Por lei, é obrigatório indicar a carga máxima de trabalho em local visível, e este limite nunca deve ser ultrapassado.",
-          transcript: "Pergunta. De acordo com a NR 11, o que deve ser indicado de forma visível em todo equipamento de transporte de materiais? Opção 1: A data do próximo exame médico obrigatório do operador. Opção 2: A carga máxima de trabalho permitida, limite que nunca deve ser ultrapassado. Opção 3: O nome completo do fabricante e a cor da máquina."
+          explanation: "CIPA é a Comissão Interna de Prevenção de Acidentes e de Assédio.",
+          transcript: "Pergunta. O que significa a sigla CIPA? A resposta correta é Comissão Interna de Prevenção de Acidentes e de Assédio."
         },
         {
-          id: "nr11-m1-q2",
+          id: "nr05-m1-q2",
           type: "question",
-          question: "Qual é o prazo de validade da autorização e quem acompanha esse vencimento?",
-          image: "assets/fotos/p2m1.png",
-          imageAlt: "Cartão de identificação do operador",
-          imageFit: "contain",
-          imagePosition: "center 22%",
+          time: 15,
+          question: "Quem indica o presidente da CIPA?",
+          image: "assets/fotos/capa.png",
+          imageAlt: "Ambiente de trabalho",
+          imageFit: "cover",
           alternatives: [
-            { text: "A validade é vitalícia e não necessita de exames ou acompanhamento." },
-            { text: "A validade é de 1 ano, e o próprio operador monitora a data e avisa a chefia.", correct: true },
-            { text: "A validade é de 3 anos, cabendo exclusivamente ao RH monitorar." }
+            { text: "Os empregados eleitos" },
+            { text: "O sindicato" },
+            { text: "A organização (empregador)", correct: true },
+            { text: "O SESMT" }
           ],
-          explanation: "O cartão é válido por exatamente 1 ano. O operador deve avisar a chefia quando estiver perto do vencimento.",
-          transcript: "Pergunta. Qual é o prazo de validade da autorização e quem acompanha esse vencimento? Opção 1: A validade é vitalícia e não necessita de exames ou acompanhamento. Opção 2: A validade é de um ano, e o próprio operador monitora a data e avisa a chefia. Opção 3: A validade é de três anos, cabendo exclusivamente ao RH monitorar."
+          explanation: "A organização indica o presidente. Os eleitos escolhem o vice.",
+          transcript: "Pergunta. Quem indica o presidente da CIPA? A organização, o empregador."
         },
         {
-          id: "nr11-m1-q3",
+          id: "nr05-m1-q3",
           type: "question",
-          question: "Qual é o principal objetivo deste treinamento de segurança para operação de empilhadeiras?",
-          image: "assets/fotos/p3m1.png",
-          imageAlt: "Treinamento de segurança com empilhadeira",
-          imageFit: "contain",
+          time: 15,
+          question: "Qual é a duração do mandato dos membros eleitos?",
+          image: "assets/fotos/capa.png",
+          imageAlt: "Ambiente de trabalho",
+          imageFit: "cover",
           alternatives: [
-            { text: "Aumentar a velocidade de carregamento dos caminhões na planta." },
-            { text: "Capacitar o operador para usar o equipamento com segurança, cumprindo a NR 11 e evitando acidentes.", correct: true },
-            { text: "Reduzir o número de operadores necessários na operação." }
+            { text: "Seis meses, sem reeleição" },
+            { text: "Um ano, com uma reeleição", correct: true },
+            { text: "Dois anos, sem reeleição" },
+            { text: "Quatro anos" }
           ],
-          explanation: "O objetivo central é capacitar para uma operação segura e eficiente, cumprindo a NR 11 e preservando vidas.",
-          transcript: "Pergunta. Qual é o principal objetivo deste treinamento de segurança para operação de empilhadeiras? Opção 1: Aumentar a velocidade de carregamento dos caminhões na planta. Opção 2: Capacitar o operador para usar o equipamento com segurança, cumprindo a NR 11 e evitando acidentes. Opção 3: Reduzir o número de operadores necessários na operação."
+          explanation: "O mandato é de um ano e admite uma reeleição.",
+          transcript: "Pergunta. Qual é a duração do mandato dos membros eleitos? Um ano, com uma reeleição."
         }
       ]
     },
@@ -209,132 +310,415 @@ window.QUESTION_SCREEN_SESSION = {
     /* ═══════════════ MÓDULO 2 ═══════════════ */
     {
       id: 2,
-      title: "Aptidão Psicofísica, Saúde e Regras de Acesso",
-      objective: "Abordar saúde, controle de acesso, distrações, faixas de trânsito e comportamento profissional.",
+      title: "Riscos ambientais e medidas de controle",
+      objective: "Higiene do trabalho, os cinco grupos de risco, percepção, mapa de risco, hierarquia de controle, EPC, EPI, LOTO, DDS e Permissão de Trabalho.",
       titleUnlock: {
-        title: "ACESSO SEGURO",
-        body: "Você reforçou aptidão, acesso e conduta no setor logístico.",
+        title: "RISCO SOB CONTROLE",
+        body: "Você reconheceu os grupos de risco e a ordem das medidas de controle.",
         icon: "✓"
       },
       screens: [
         {
-          id: "nr11-m2-capa",
+          id: "nr05-m2-capa",
           type: "cover",
-          image: "assets/fotos/capa-modulo2.png",
-          imageAlt: "Capa do módulo 2",
-          title: "Módulo 2 — Aptidão Psicofísica, Saúde e Regras de Acesso",
-          subtitle: "Saúde, acesso, circulação e comportamento no armazém.",
-          transcript: "Início do Módulo 2. Aptidão Psicofísica, Saúde e Regras de Acesso. Neste módulo você vai revisar saúde física e mental na operação, controle de acesso, regras para motoristas e manobristas, distrações, faixas de trânsito e comportamento profissional."
+          image: "assets/fotos/capa.png",
+          imageAlt: "Ambiente de trabalho",
+          title: "Módulo 2 — Riscos ambientais e medidas de controle",
+          subtitle: "Grupos de risco, percepção, EPC, EPI, LOTO, DDS e permissão de trabalho.",
+          transcript: "Início do Módulo 2. Riscos ambientais e medidas de controle. Higiene do trabalho, os cinco grupos de risco, o mapa, a hierarquia de controle, o EPC, o EPI, o LOTO, o DDS e a Permissão de Trabalho."
         },
         {
-          id: "nr11-m2-saude",
+          id: "nr05-m2-v-higiene",
           type: "video",
           kicker: "Vídeo",
-          title: "Saúde Física e Mental na Operação",
-          playerId: "panda-4eca7b85-1849-45d4-bea8-712f176228e8",
-          embed: "https://player-vz-d35edf2a-8e7.tv.pandavideo.com.br/embed/?v=4eca7b85-1849-45d4-bea8-712f176228e8",
-          transcript: "Vídeo. Saúde Física e Mental na Operação. Aptidão Psicofísica, Saúde e Regras de Acesso. Assista ao vídeo sobre saúde física e mental na operação. Avance quando concluir."
+          title: "Higiene do trabalho e mapa de risco",
+          duration: "cerca de 1 min",
+          scene: "Os cinco grupos e a simbologia do mapa",
+          brief: "Higiene do trabalho antecipa, reconhece, avalia e controla os agentes. O mapa marca cada risco com um círculo na cor do grupo.",
+          transcript: "Higiene do trabalho é a ciência de antecipar, reconhecer, avaliar e controlar os agentes que colocam a saúde em risco. Riscos ambientais causam danos quando passam dos limites de tolerância, conforme a natureza, a concentração ou intensidade e o tempo de exposição. Eles entram pela respiração, pela pele e pela digestão. São cinco grupos: físicos, químicos, biológicos, ergonômicos e de acidentes. A CIPA identifica os riscos, mas não faz medições. O mapa de risco deixou de ser obrigatório. O círculo é pequeno, médio ou grande, na cor do grupo."
         },
         {
-          id: "nr11-m2-acesso",
-          type: "video",
-          kicker: "Vídeo",
-          title: "Controle de Acesso e Integração de Segurança",
-          playerId: "panda-edfcf734-41cd-44fa-923c-5981e0e3a037",
-          embed: "https://player-vz-d35edf2a-8e7.tv.pandavideo.com.br/embed/?v=edfcf734-41cd-44fa-923c-5981e0e3a037",
-          transcript: "Vídeo. Controle de Acesso e Integração de Segurança. Aptidão Psicofísica, Saúde e Regras de Acesso. Assista ao vídeo sobre controle de acesso e integração de segurança. Avance quando concluir."
-        },
-        {
-          id: "nr11-m2-motoristas",
+          id: "nr05-m2-grupos",
           type: "content",
-          layout: "devices",
-          kicker: "Circulação",
-          title: "Regras para Motoristas e Manobristas",
-          accent: "Motoristas e Manobristas",
-          body: "Toque nas setas e avance no fluxo: 10 regras para proteger o pedestre.",
-          items: [
-            { icon: "🚦", title: "20 km/h", text: "Velocidade máxima dentro da unidade." },
-            { icon: "🚨", title: "Pisca-alerta + faróis", text: "Sempre ligados na circulação interna." },
-            { icon: "🔒", title: "Cinto + condutor habilitado", text: "Cinto obrigatório. Somente condutor habilitado." },
-            { icon: "🛑", title: "Faixa de pedestre = PARE", text: "Pare, olhe os dois lados e dê preferência ao pedestre (contato visual)." },
-            { icon: "📵", title: "Celular: proibido", text: "Proibido usar ou manusear celular ao dirigir." },
-            { icon: "🚫", title: "Nunca bloqueie áreas críticas", text: "Não pare sobre faixas, rampas ou em frente a equipamentos de emergência." },
-            { icon: "🚛", title: "Carga/descarga só nas docas", text: "Use apenas áreas sinalizadas para carga e descarga." },
-            { icon: "🟥", title: "Na Red Zone", text: "NUNCA pessoa e empilhadeira ao mesmo tempo." },
-            { icon: "🅿️", title: "Parada segura do caminhão", text: "Desligado, freio estacionário acionado e trava-rodas." },
-            { icon: "🚸", title: "Se precisar descer, use a rota segura", text: "Transite pela frente da doca e pelas faixas de pedestres." }
+          layout: "list",
+          kicker: "Mapa de risco",
+          title: "Os cinco grupos e as cores",
+          body: "O tamanho do círculo — pequeno, médio ou grande — mostra a intensidade. As vias de ingresso são respiratória, cutânea e digestiva.",
+          cards: [
+            { icon: "●", title: "Físicos · verde", body: "Ruído, vibrações, radiações, frio, calor, pressões anormais e umidade." },
+            { icon: "●", title: "Químicos · vermelho", body: "Poeiras, fumos, névoas, neblinas, gases, vapores e substâncias químicas." },
+            { icon: "●", title: "Biológicos · marrom", body: "Vírus, bactérias, protozoários, fungos, parasitas e bacilos." },
+            { icon: "●", title: "Ergonômicos · amarelo", body: "Esforço, peso, postura, ritmo, turnos, jornada e monotonia." },
+            { icon: "●", title: "Acidentes · azul", body: "Arranjo físico, máquinas, ferramentas, eletricidade, incêndio, armazenamento e animais peçonhentos." }
           ],
-          transcript: "Regras para Motoristas e Manobristas. Os motoristas e manobristas devem conduzir seus veículos de forma a proteger o pedestre. Velocidade máxima de vinte quilômetros por hora dentro da unidade. Pisca-alerta e faróis sempre ligados na circulação interna. Cinto obrigatório e somente condutor habilitado. Na faixa de pedestre, pare, olhe os dois lados e dê preferência ao pedestre, com contato visual. Proibido usar ou manusear celular ao dirigir. Nunca bloqueie áreas críticas: não pare sobre faixas, rampas ou em frente a equipamentos de emergência. Carga e descarga somente nas docas sinalizadas. Na Red Zone, nunca pessoa e empilhadeira ao mesmo tempo. Parada segura do caminhão: desligado, freio estacionário acionado e trava-rodas. Se precisar descer, use a rota segura: transite pela frente da doca e pelas faixas de pedestres."
+          transcript: "Cinco grupos de risco. Físicos, em verde: ruído, vibração, radiação, frio, calor e pressões. Químicos, em vermelho: poeiras, fumos, gases e vapores. Biológicos, em marrom: vírus, bactérias, fungos e parasitas. Ergonômicos, em amarelo: esforço, postura, ritmo e monotonia. De acidentes, em azul: máquinas, eletricidade, incêndio e armazenamento."
         },
         {
-          id: "nr11-m2-distracoes",
-          type: "video",
-          kicker: "Vídeo",
-          title: "Distrações e Proibições no Setor Logístico",
-          playerId: "panda-fe728316-41bf-4df4-a14d-6fa841a51304",
-          embed: "https://player-vz-d35edf2a-8e7.tv.pandavideo.com.br/embed/?v=fe728316-41bf-4df4-a14d-6fa841a51304",
-          transcript: "Vídeo. Distrações e Proibições no Setor Logístico. Aptidão Psicofísica, Saúde e Regras de Acesso. Assista ao vídeo sobre distrações e proibições no setor logístico. Avance quando concluir."
-        },
-        {
-          id: "nr11-m2-faixas",
-          type: "video",
-          kicker: "Vídeo",
-          title: "Faixas de Trânsito e Preferências de Passagem",
-          playerId: "panda-4dccb39a-a706-47f3-bd25-e8ac66146341",
-          embed: "https://player-vz-d35edf2a-8e7.tv.pandavideo.com.br/embed/?v=4dccb39a-a706-47f3-bd25-e8ac66146341",
-          transcript: "Vídeo. Faixas de Trânsito e Preferências de Passagem. Aptidão Psicofísica, Saúde e Regras de Acesso. Assista ao vídeo sobre faixas de trânsito e preferências de passagem. Avance quando concluir."
-        },
-        {
-          id: "nr11-m2-bloqueio",
-          type: "video",
-          kicker: "Vídeo",
-          title: "Bloqueio de Áreas Críticas e Estacionamento Preventivo",
-          playerId: "panda-f7e9c49b-83a8-4ee7-9a10-c571b38b455e",
-          embed: "https://player-vz-d35edf2a-8e7.tv.pandavideo.com.br/embed/?v=f7e9c49b-83a8-4ee7-9a10-c571b38b455e",
-          transcript: "Vídeo. Bloqueio de Áreas Críticas e Estacionamento Preventivo. Aptidão Psicofísica, Saúde e Regras de Acesso. Assista ao vídeo sobre bloqueio de áreas críticas e estacionamento preventivo. Avance quando concluir."
-        },
-        {
-          id: "nr11-m2-comportamento",
-          type: "video",
-          kicker: "Vídeo",
-          title: "Comportamento Profissional e Brincadeiras Inadequadas",
-          playerId: "panda-b4e3b2a6-03be-4ca1-b444-09f8b902f74a",
-          embed: "https://player-vz-d35edf2a-8e7.tv.pandavideo.com.br/embed/?v=b4e3b2a6-03be-4ca1-b444-09f8b902f74a",
-          transcript: "Vídeo. Comportamento Profissional e Brincadeiras Inadequadas. Aptidão Psicofísica, Saúde e Regras de Acesso. Assista ao vídeo sobre comportamento profissional e brincadeiras inadequadas. Avance quando concluir."
-        },
-        {
-          id: "nr11-m2-vf",
-          type: "sort",
-          vf: true,
-          title: "Verdadeiro ou falso — Módulo 2",
-          body: "4 afirmações sobre aptidão, acesso e circulação. Acerte no mínimo 3.",
-          transcript: "Desafio do módulo 2. Quatro afirmações sobre aptidão psicofísica, acesso e circulação. Acerte no mínimo três. Afirmação 1: Se o operador estiver cansado, com sono ou sob efeito de medicamento que altere os reflexos, ainda pode operar reduzindo a velocidade. Afirmação 2: Somente condutor habilitado pode circular na unidade, e o uso do cinto de segurança é obrigatório. Afirmação 3: É permitido manusear o celular ao dirigir se for uma ligação de trabalho. Afirmação 4: Na faixa de pedestre, o motorista deve parar, olhar os dois lados e dar preferência ao pedestre, com contato visual.",
-          time: 60,
-          minCorrect: 3,
-          left: { id: "falso", label: "Falso", icon: "F" },
-          right: { id: "verdadeiro", label: "Verdadeiro", icon: "V" },
+          id: "nr05-m2-mapa",
+          type: "content",
+          layout: "list",
+          kicker: "Mapa de risco",
+          title: "As quatro etapas do mapa",
           items: [
-            {
-              text: "Se o operador estiver cansado, com sono ou sob efeito de medicamento que altere os reflexos, ainda pode operar reduzindo a velocidade.",
-              bin: "falso",
-              hint: "Aptidão psicofísica é obrigatória. Cansaço, sono, álcool, drogas ou medicamentos impedem a operação."
-            },
-            {
-              text: "Somente condutor habilitado pode circular na unidade, e o uso do cinto de segurança é obrigatório.",
-              bin: "verdadeiro",
-              hint: "Acesso controlado: cinto obrigatório e somente condutor habilitado e integrado."
-            },
-            {
-              text: "É permitido manusear o celular ao dirigir se for uma ligação de trabalho.",
-              bin: "falso",
-              hint: "Proibido usar ou manusear celular ao dirigir."
-            },
-            {
-              text: "Na faixa de pedestre, o motorista deve parar, olhar os dois lados e dar preferência ao pedestre, com contato visual.",
-              bin: "verdadeiro",
-              hint: "Faixa de pedestre = PARE. Prefira o pedestre e confirme o contato visual."
-            }
-          ]
+            { n: "1", title: "Conhecimento", text: "Trabalhadores, jornada, instrumentos, materiais, atividades e ambiente." },
+            { n: "2", title: "Identificação", text: "Reconhecer os riscos presentes no setor." },
+            { n: "3", title: "Medidas existentes", text: "Proteção coletiva, organização do trabalho, EPI, higiene e conforto, e se funcionam." },
+            { n: "4", title: "Elaboração", text: "Desenhar ou corrigir sobre o layout: grupo, cor, expostos, agente e intensidade." }
+          ],
+          transcript: "As quatro etapas do mapa de risco. Primeiro, conhecer pessoas, materiais e o ambiente. Segundo, identificar os riscos. Terceiro, ver as medidas que já existem e se funcionam. Quarto, elaborar ou corrigir o mapa sobre a planta do setor."
+        },
+        {
+          id: "nr05-m2-v-fisicos",
+          type: "video",
+          kicker: "Vídeo",
+          title: "Riscos físicos",
+          duration: "cerca de 1 min",
+          scene: "Ruído, vibração e calor no dia a dia",
+          brief: "Ruído, vibração, calor, frio, radiações e pressões anormais. Cada um tem efeito e forma de controle.",
+          transcript: "Os riscos físicos são ruído, vibração, calor, frio, umidade, radiações e pressões anormais. O ruído, além da perda auditiva, causa insônia, dor de cabeça, alterações na pressão, gastrite e estresse, e aumenta os acidentes. A vibração localizada afeta mãos e braços. A de corpo inteiro afeta a coluna. O calor em excesso leva à desidratação, ao desmaio e a câimbras. O controle é aclimatação, pausas, hidratação e EPI. As radiações ionizantes se controlam com tempo, distância e blindagem. As não ionizantes queimam a pele e os olhos."
+        },
+        {
+          id: "nr05-m2-fisicos",
+          type: "content",
+          layout: "list",
+          kicker: "Físicos",
+          title: "Efeitos e controles",
+          bullets: [
+            "Ruído: perda auditiva, insônia, pressão alterada, gastrite, irritabilidade e estresse",
+            "Vibração localizada: mãos e braços. Corpo inteiro: coluna, rins e dores lombares",
+            "Calor: desidratação, desmaio, sobrecarga do coração e câimbras",
+            "Controle do calor: aclimatação, pausas da NR 15, hidratação, reposição de sais e EPI",
+            "Frio: vias respiratórias, rinite, asma, LER e DORT e lesões nas extremidades",
+            "Ionizantes: tempo, distância e blindagem",
+            "Não ionizantes: queimaduras na pele e nos olhos",
+            "Pressões anormais: trabalho submerso, intoxicação por gás carbônico e embolia"
+          ],
+          transcript: "Riscos físicos. O ruído afeta audição, sono, pressão e estresse. A vibração localizada atinge mãos e braços, e a de corpo inteiro atinge a coluna. O calor pede aclimatação, pausas, água e EPI. O frio agride as extremidades e as vias respiratórias. Ionizantes se controlam com tempo, distância e blindagem. Não ionizantes queimam pele e olhos."
+        },
+        {
+          id: "nr05-m2-v-quimicos",
+          type: "video",
+          kicker: "Vídeo",
+          title: "Riscos químicos e biológicos",
+          duration: "cerca de 1 min",
+          scene: "O caminho da poeira no corpo",
+          brief: "A dose faz o veneno. Quanto menor a poeira, mais fundo ela chega. Os biológicos vão de vírus a bacilos.",
+          transcript: "Os agentes químicos entram pela pele, pela respiração ou pela ingestão, na forma de gases, fumos, poeiras, névoas e vapores. Quanto menor a poeira, mais fundo ela chega. Na toxicologia, a dose faz o veneno. Os gases podem ser asfixiantes, tóxicos ou inflamáveis. Os fumos vêm de metais fundidos, como na soldagem. Os riscos biológicos vêm de vírus, bactérias, fungos, protozoários, parasitas e bacilos, e causam desde gripe e micose até tuberculose."
+        },
+        {
+          id: "nr05-m2-quimicos",
+          type: "content",
+          layout: "list",
+          kicker: "Químicos e biológicos",
+          title: "Para consultar",
+          bullets: [
+            "Intoxicação: contato, absorção, ação no organismo e sintomas",
+            "A absorção depende da solubilidade, do tamanho da partícula, da área de contato e do tempo",
+            "Asfixia simples, química (monóxido de carbono) e metabólica",
+            "Fumos: metais fundidos e resfriados, como na solda",
+            "Poeira: quanto menor a partícula, mais fundo ela chega nos pulmões",
+            "Vírus: gripe, caxumba. Bactérias: pneumonia. Protozoários: malária, toxoplasmose",
+            "Fungos: micoses. Parasitas: vermes. Bacilos: tuberculose"
+          ],
+          transcript: "Riscos químicos e biológicos. A intoxicação passa por contato, absorção, ação e sintomas. A dose faz o veneno. Gases asfixiam, são tóxicos ou inflamáveis. Fumos vêm da solda. A poeira menor chega mais fundo. Vírus, bactérias, fungos, protozoários, parasitas e bacilos são os agentes biológicos."
+        },
+        {
+          id: "nr05-m2-v-ergo",
+          type: "video",
+          kicker: "Vídeo",
+          title: "Riscos ergonômicos e de acidentes",
+          duration: "cerca de 1 min",
+          scene: "Postura e um armazém organizado",
+          brief: "A NR 17 adapta o trabalho à pessoa. Os riscos de acidentes vêm do arranjo, das máquinas e da eletricidade.",
+          transcript: "Os riscos ergonômicos causam desconforto físico ou psicológico. A NR dezessete adapta o trabalho ao trabalhador: cargas, mobiliário, equipamentos, ambiente e organização. Os fatores psicossociais incluem sobrecarga ou subcarga, tarefa curta e repetitiva, desvio de função e controle excessivo. Os riscos de acidentes vêm do arranjo físico ruim, de máquinas sem proteção, de ferramentas defeituosas, da eletricidade, de incêndio, de animais peçonhentos e do armazenamento inadequado. Pela NR um, a empresa deve ouvir os trabalhadores sobre a percepção de riscos, e a CIPA pode ser esse canal."
+        },
+        {
+          id: "nr05-m2-ergo",
+          type: "content",
+          layout: "list",
+          kicker: "Ergonomia",
+          title: "NR 17 e fatores psicossociais",
+          bullets: [
+            "A NR 17 abrange cargas, mobiliário, equipamentos, ambiente e organização do trabalho",
+            "Estressores: ferramenta ruim, sobrecarga ou subcarga, ciclo curto, conteúdo pobre, desvio de função e controle excessivo",
+            "Sinais de estresse: dor de cabeça, mudança de apetite, insônia, cansaço, tensão muscular e imunidade baixa",
+            "Riscos de acidente: arranjo físico, máquina sem proteção, eletricidade, incêndio, animais peçonhentos e armazenamento"
+          ],
+          transcript: "Ergonomia. A NR dezessete adapta o trabalho à pessoa: cargas, mobiliário, equipamentos, ambiente e organização. Sobrecarga, tarefa repetitiva e controle excessivo são fatores psicossociais. Arranjo físico ruim, máquina sem proteção, eletricidade e armazenamento inadequado são riscos de acidente."
+        },
+        {
+          id: "nr05-m2-v-percepcao",
+          type: "video",
+          kicker: "Vídeo",
+          title: "Percepção de risco",
+          duration: "cerca de 1 min",
+          scene: "Rotina que acostuma e risco raro que assusta",
+          brief: "A tarefa de todo dia tende a ser subestimada. O risco raro ou assustador tende a ser superestimado.",
+          transcript: "A percepção é um processo ativo: a pessoa dá significado ao que vê. Quem acha que não existe jeito melhor deixa de avaliar os riscos. Cada vez que o risco não dá errado, a pessoa acredita mais que está segura. Nas tarefas frequentes vem a habituação: a pessoa se acostuma e subestima o perigo. O risco raro, desconhecido ou assustador tende a ser superestimado. Quem se fixa num único risco pode esquecer os outros. Por isso, converse com a equipe: a percepção de cada um corresponde ao perigo real?"
+        },
+        {
+          id: "nr05-m2-v-hierarquia",
+          type: "video",
+          kicker: "Vídeo",
+          title: "Hierarquia de controle, EPC e EPI",
+          duration: "cerca de 1 min",
+          scene: "Da eliminação ao EPI",
+          brief: "Primeiro eliminar a fonte. O EPI é o último recurso. O EPC protege sem depender da vontade de quem usa.",
+          transcript: "Para controlar os riscos, siga a hierarquia: eliminar a fonte, substituir por algo mais seguro, controles, sinalização e, por último, o EPI. As medidas administrativas são reuniões, planos e treinamentos. O EPC é coletivo e passivo: protege sem depender da vontade de ninguém, e por isso tem prioridade. O EPI protege contra o risco, mas não evita o acidente, e depende de quem usa. A empresa fornece de graça, adequado e em bom estado, treina, exige o uso e registra a entrega. Recusar o EPI sem justificativa é falta do empregado e pode levar à demissão por justa causa, pelo artigo cento e cinquenta e oito da CLT."
+        },
+        {
+          id: "nr05-m2-epi",
+          type: "content",
+          layout: "list",
+          kicker: "EPC e EPI",
+          title: "Quem faz o quê",
+          bullets: [
+            "Hierarquia: eliminar, substituir, controlar, sinalizar e, por último, o EPI",
+            "O EPC é coletivo, passivo e tem prioridade de implantação",
+            "A empresa fornece EPI de graça, adequado e em perfeito estado, quando o coletivo não basta, durante a implantação e nas emergências",
+            "Empregador: comprar só o aprovado, treinar, exigir o uso, substituir na hora e registrar a entrega",
+            "Registro: nome, tipo de EPI, data e número do CA",
+            "Empregado: usar só para a finalidade, guardar, conservar e avisar dano ou perda",
+            "Recusa injustificada é falta, pelo art. 158 da CLT"
+          ],
+          transcript: "Hierarquia de controle: eliminar, substituir, controlar, sinalizar e, por último, o EPI. O EPC tem prioridade porque protege sem depender da vontade de ninguém. A empresa fornece o EPI de graça, treina, exige o uso e registra a entrega. O empregado usa, guarda e avisa quando estraga. Recusar sem justificativa é falta."
+        },
+        {
+          id: "nr05-m2-v-loto",
+          type: "video",
+          kicker: "Vídeo",
+          title: "LOTO, DDS e Permissão de Trabalho",
+          duration: "cerca de 1 min",
+          scene: "Bloqueio, diálogo antes do turno e a permissão",
+          brief: "O LOTO bloqueia energias perigosas. O DDS dura de cinco a dez minutos. A PT controla o trabalho perigoso.",
+          transcript: "O LOTO, bloqueio e etiquetagem, evita o contato acidental com as energias perigosas da máquina. A CIPA verifica o uso correto dos bloqueios e se eles estão guardados perto da operação. O DDS, Diálogo Diário de Segurança, é uma conversa de cinco a dez minutos antes do turno. A Permissão de Trabalho controla os trabalhos potencialmente perigosos: é um documento com as medidas de controle, de emergência e de resgate. A CIPA verifica se a PT está bem preenchida e se há uma cópia no local."
+        },
+        {
+          id: "nr05-m2-loto",
+          type: "content",
+          layout: "roles",
+          kicker: "Rotina",
+          title: "LOTO, DDS e PT",
+          items: [
+            { tag: "LOTO", title: "Bloquear e etiquetar", text: "A CIPA cobra o uso correto, a disponibilidade e a guarda dos bloqueios perto da operação." },
+            { tag: "DDS", title: "5 a 10 minutos", text: "Antes do turno, perto da linha. Divulga, conscientiza e abre o diálogo." },
+            { tag: "PT", title: "Trabalho perigoso", text: "Documento escrito com controle, emergência e resgate, e uma cópia no local." }
+          ],
+          transcript: "LOTO: bloquear e etiquetar as energias da máquina. DDS: diálogo de cinco a dez minutos antes do turno. Permissão de Trabalho: documento com controle, emergência e resgate, preenchido e com cópia no local."
+        },
+        {
+          id: "nr05-m2-quiz",
+          type: "quiz-intro",
+          icon: "▣",
+          title: "Classifique · riscos e percepção",
+          body: "Doze perguntas para classificar o risco, a percepção e a medida de controle. Acerte no mínimo <strong>9</strong>.",
+          count: 12,
+          minCorrect: 9,
+          transcript: "Classifique, do módulo 2. Doze perguntas sobre o grupo do risco, se a pessoa subestima ou superestima, e se a medida é EPC ou EPI. Acerte no mínimo nove."
+        },
+        {
+          id: "nr05-m2-q1",
+          type: "question",
+          time: 20,
+          question: "Em qual grupo está o ruído?",
+          image: "assets/fotos/capa.png",
+          imageAlt: "Ambiente de trabalho",
+          imageFit: "cover",
+          alternatives: [
+            { text: "Físico (verde)", correct: true },
+            { text: "Químico (vermelho)" },
+            { text: "Ergonômico (amarelo)" },
+            { text: "De acidente (azul)" }
+          ],
+          explanation: "Ruído é risco físico.",
+          transcript: "Pergunta. Em qual grupo está o ruído? Físico, verde."
+        },
+        {
+          id: "nr05-m2-q2",
+          type: "question",
+          time: 20,
+          question: "Em qual grupo estão os fumos de solda?",
+          image: "assets/fotos/capa.png",
+          imageAlt: "Ambiente de trabalho",
+          imageFit: "cover",
+          alternatives: [
+            { text: "Biológico (marrom)" },
+            { text: "Químico (vermelho)", correct: true },
+            { text: "Físico (verde)" },
+            { text: "Ergonômico (amarelo)" }
+          ],
+          explanation: "Fumos de solda são agentes químicos.",
+          transcript: "Pergunta. Em qual grupo estão os fumos de solda? Químico, vermelho."
+        },
+        {
+          id: "nr05-m2-q3",
+          type: "question",
+          time: 20,
+          question: "Em qual grupo estão vírus, bactérias e fungos?",
+          image: "assets/fotos/capa.png",
+          imageAlt: "Ambiente de trabalho",
+          imageFit: "cover",
+          alternatives: [
+            { text: "Químico (vermelho)" },
+            { text: "De acidente (azul)" },
+            { text: "Biológico (marrom)", correct: true },
+            { text: "Físico (verde)" }
+          ],
+          explanation: "Vírus, bactérias e fungos são riscos biológicos.",
+          transcript: "Pergunta. Em qual grupo estão vírus, bactérias e fungos? Biológico, marrom."
+        },
+        {
+          id: "nr05-m2-q4",
+          type: "question",
+          time: 20,
+          question: "Em qual grupo está a postura inadequada?",
+          image: "assets/fotos/capa.png",
+          imageAlt: "Ambiente de trabalho",
+          imageFit: "cover",
+          alternatives: [
+            { text: "Ergonômico (amarelo)", correct: true },
+            { text: "Físico (verde)" },
+            { text: "De acidente (azul)" },
+            { text: "Biológico (marrom)" }
+          ],
+          explanation: "Postura inadequada é risco ergonômico.",
+          transcript: "Pergunta. Em qual grupo está a postura inadequada? Ergonômico, amarelo."
+        },
+        {
+          id: "nr05-m2-q5",
+          type: "question",
+          time: 20,
+          question: "Em qual grupo está a máquina sem proteção?",
+          image: "assets/fotos/capa.png",
+          imageAlt: "Ambiente de trabalho",
+          imageFit: "cover",
+          alternatives: [
+            { text: "Ergonômico (amarelo)" },
+            { text: "Químico (vermelho)" },
+            { text: "De acidente (azul)", correct: true },
+            { text: "Físico (verde)" }
+          ],
+          explanation: "Máquina sem proteção é risco de acidente.",
+          transcript: "Pergunta. Em qual grupo está a máquina sem proteção? De acidente, azul."
+        },
+        {
+          id: "nr05-m2-q6",
+          type: "question",
+          time: 20,
+          question: "Uma tarefa feita todos os dias tende a ser…",
+          image: "assets/fotos/capa.png",
+          imageAlt: "Ambiente de trabalho",
+          imageFit: "cover",
+          alternatives: [
+            { text: "Subestimada", correct: true },
+            { text: "Superestimada" },
+            { text: "Eliminada pela habituação" },
+            { text: "Sempre percebida com mais medo" }
+          ],
+          explanation: "A rotina habitua: a pessoa subestima o risco que conhece bem.",
+          transcript: "Pergunta. Uma tarefa feita todos os dias tende a ser subestimada."
+        },
+        {
+          id: "nr05-m2-q7",
+          type: "question",
+          time: 20,
+          question: "Um risco desconhecido ou que provoca medo tende a ser…",
+          image: "assets/fotos/capa.png",
+          imageAlt: "Ambiente de trabalho",
+          imageFit: "cover",
+          alternatives: [
+            { text: "Subestimado, porque é raro" },
+            { text: "Superestimado", correct: true },
+            { text: "Ignorado pela CIPA" },
+            { text: "Classificado sempre como ergonômico" }
+          ],
+          explanation: "O risco raro, desconhecido ou assustador tende a ser superestimado.",
+          transcript: "Pergunta. Um risco desconhecido ou que provoca medo tende a ser superestimado."
+        },
+        {
+          id: "nr05-m2-q8",
+          type: "question",
+          time: 20,
+          question: "Uma consequência que demora a aparecer tende a ser…",
+          image: "assets/fotos/capa.png",
+          imageAlt: "Ambiente de trabalho",
+          imageFit: "cover",
+          alternatives: [
+            { text: "Superestimada" },
+            { text: "Subestimada", correct: true },
+            { text: "Tratada como risco biológico" },
+            { text: "Eliminada só com EPI" }
+          ],
+          explanation: "O que demora a aparecer engana: a pessoa subestima.",
+          transcript: "Pergunta. Uma consequência que demora a aparecer tende a ser subestimada."
+        },
+        {
+          id: "nr05-m2-q9",
+          type: "question",
+          time: 20,
+          question: "A proteção fixa nas partes móveis da máquina é…",
+          image: "assets/fotos/capa.png",
+          imageAlt: "Ambiente de trabalho",
+          imageFit: "cover",
+          alternatives: [
+            { text: "EPC, coletivo", correct: true },
+            { text: "EPI, individual" },
+            { text: "Só uma sinalização" },
+            { text: "Uma medida que depende da vontade de quem usa" }
+          ],
+          explanation: "Proteção fixa é EPC: funciona sem depender da vontade do trabalhador.",
+          transcript: "Pergunta. A proteção fixa nas partes móveis é EPC, coletivo."
+        },
+        {
+          id: "nr05-m2-q10",
+          type: "question",
+          time: 20,
+          question: "A luva e o óculos de segurança são…",
+          image: "assets/fotos/capa.png",
+          imageAlt: "Ambiente de trabalho",
+          imageFit: "cover",
+          alternatives: [
+            { text: "EPC, porque protegem o grupo" },
+            { text: "EPI, individual", correct: true },
+            { text: "A primeira medida da hierarquia" },
+            { text: "Substitutos da eliminação do risco" }
+          ],
+          explanation: "Luva e óculos são EPI e dependem de quem usa.",
+          transcript: "Pergunta. Luva e óculos de segurança são EPI, individual."
+        },
+        {
+          id: "nr05-m2-q11",
+          type: "question",
+          time: 20,
+          question: "Na hierarquia de controle, o EPI é…",
+          image: "assets/fotos/capa.png",
+          imageAlt: "Ambiente de trabalho",
+          imageFit: "cover",
+          alternatives: [
+            { text: "A primeira medida, antes de eliminar a fonte" },
+            { text: "O último recurso", correct: true },
+            { text: "Igual ao EPC em prioridade" },
+            { text: "Dispensável se houver DDS" }
+          ],
+          explanation: "A ordem é eliminar, substituir, controlar, sinalizar e, por último, o EPI.",
+          transcript: "Pergunta. Na hierarquia de controle, o EPI é o último recurso."
+        },
+        {
+          id: "nr05-m2-q12",
+          type: "question",
+          time: 20,
+          question: "O que a CIPA faz em relação aos riscos ambientais?",
+          image: "assets/fotos/capa.png",
+          imageAlt: "Ambiente de trabalho",
+          imageFit: "cover",
+          alternatives: [
+            { text: "Faz a avaliação quantitativa e as medições" },
+            { text: "Identifica os riscos; a medição não é atribuição dela", correct: true },
+            { text: "Substitui o PGR e o PCMSO" },
+            { text: "Só atua depois do acidente" }
+          ],
+          explanation: "A CIPA identifica. A avaliação quantitativa não é atribuição dela.",
+          transcript: "Pergunta. A CIPA identifica os riscos. A medição quantitativa não é atribuição dela."
         }
       ]
     },
@@ -342,206 +726,201 @@ window.QUESTION_SCREEN_SESSION = {
     /* ═══════════════ MÓDULO 3 ═══════════════ */
     {
       id: 3,
-      title: "Normas de Trânsito Interno e Circulação",
-      objective: "Operar com velocidade segura, sinalização, estabilidade, capacidade de carga e checklist pré-uso.",
+      title: "Acidentes, legislação e investigação",
+      objective: "Acidente e doença do trabalho, Previdência, adicionais, CAT, responsabilidades e a investigação até a causa raiz.",
       titleUnlock: {
-        title: "CIRCULAÇÃO SEGURA",
-        body: "Você consolidou trânsito interno, estabilidade e checklist da retrátil.",
+        title: "CAUSA NA RAIZ",
+        body: "Você ordenou a reação inicial e o caminho da investigação até a divulgação.",
         icon: "✓"
       },
       screens: [
         {
-          id: "nr11-m3-capa",
+          id: "nr05-m3-capa",
           type: "cover",
-          image: "assets/fotos/capa-modulo3.png",
-          imageAlt: "Capa do módulo 3",
-          title: "Módulo 3 — Normas de Trânsito Interno e Circulação",
-          subtitle: "Velocidade, sinalização, estabilidade e checklist da retrátil.",
-          transcript: "Início do Módulo 3. Normas de Trânsito Interno e Circulação. Neste módulo você vai revisar velocidade máxima, sinalização luminosa, cinto de segurança, regras de trânsito interno, características da empilhadeira retrátil, estabilidade, capacidade de carga e checklist pré-uso."
+          image: "assets/fotos/capa.png",
+          imageAlt: "Ambiente de trabalho",
+          title: "Módulo 3 — Acidentes, legislação e investigação",
+          subtitle: "Conceitos, benefícios, CAT e o passo a passo da investigação.",
+          transcript: "Início do Módulo 3. Acidentes, legislação e investigação. Conceitos de acidente e doença, Previdência, adicionais, CAT, responsabilidades e a investigação."
         },
         {
-          id: "nr11-m3-velocidade",
+          id: "nr05-m3-v-acidente",
           type: "video",
           kicker: "Vídeo",
-          title: "Velocidade Máxima e Consciência Situacional",
-          playerId: "panda-eec8d062-eea2-4e55-bae3-ade83e1931fb",
-          embed: "https://player-vz-d35edf2a-8e7.tv.pandavideo.com.br/embed/?v=eec8d062-eea2-4e55-bae3-ade83e1931fb",
-          transcript: "Vídeo. Velocidade Máxima e Consciência Situacional. Normas de Trânsito Interno e Circulação. Assista ao vídeo sobre velocidade máxima e consciência situacional. Avance quando concluir."
+          title: "Acidente e doença do trabalho",
+          duration: "cerca de 1 min",
+          scene: "Conceito prevencionista, conceito legal e as doenças",
+          brief: "Pelo conceito prevencionista, acidente é toda ocorrência não programada que interfere no trabalho. Doença profissional e doença do trabalho não são a mesma coisa.",
+          transcript: "Pelo conceito prevencionista, acidente é toda ocorrência não programada que interfere no trabalho, causando lesão, dano material ou perda de tempo. Pelo conceito legal, é o que ocorre a serviço da empresa e causa lesão ou perturbação funcional, com morte ou redução da capacidade de trabalho. A lei também equipara agressão, imprudência de um colega e força maior, e vale no serviço externo, na viagem a serviço e no trajeto. Doença profissional é típica da atividade. Doença do trabalho vem das condições do ambiente. Não contam a degenerativa, a da idade, a que não incapacita e a endêmica da região, salvo se vier da exposição no trabalho."
         },
         {
-          id: "nr11-m3-sinalizacao",
-          type: "video",
-          kicker: "Vídeo",
-          title: "Sinalização Luminosa e Visibilidade Ativa",
-          playerId: "panda-e96a2a15-9ee5-4c89-b62a-07dc40bfef00",
-          embed: "https://player-vz-d35edf2a-8e7.tv.pandavideo.com.br/embed/?v=e96a2a15-9ee5-4c89-b62a-07dc40bfef00",
-          transcript: "Vídeo. Sinalização Luminosa e Visibilidade Ativa. Normas de Trânsito Interno e Circulação. Assista ao vídeo sobre sinalização luminosa e visibilidade ativa. Avance quando concluir."
-        },
-        {
-          id: "nr11-m3-cinto",
-          type: "video",
-          kicker: "Vídeo",
-          title: "Cinto de Segurança e Ergonomia na Cabine",
-          playerId: "panda-dd52dd71-c99d-4220-94eb-d04128ce4b46",
-          embed: "https://player-vz-d35edf2a-8e7.tv.pandavideo.com.br/embed/?v=dd52dd71-c99d-4220-94eb-d04128ce4b46",
-          transcript: "Vídeo. Cinto de Segurança e Ergonomia na Cabine. Normas de Trânsito Interno e Circulação. Assista ao vídeo sobre cinto de segurança e ergonomia na cabine. Avance quando concluir."
-        },
-        {
-          id: "nr11-m3-regras",
+          id: "nr05-m3-acidente",
           type: "content",
-          layout: "devices",
-          kicker: "Trânsito",
-          title: "Regras de Trânsito Interno",
-          accent: "Trânsito Interno",
-          body: "Toque nas setas e avance no fluxo: 9 regras de proteção ao pedestre.",
-          items: [
-            { icon: "🚦", title: "20 km/h", text: "Velocidade máxima de 20 km/h dentro da unidade." },
-            { icon: "🚨", title: "Pisca-alerta + faróis", text: "Pisca-alerta e faróis sempre ligados na circulação interna." },
-            { icon: "🔒", title: "Cinto + condutor habilitado", text: "Cinto obrigatório e somente condutor habilitado." },
-            { icon: "🛑", title: "Faixa de pedestre = PARE", text: "Preferência ao pedestre na faixa, com contato visual." },
-            { icon: "📵", title: "Celular: proibido", text: "Proibido usar ou manusear celular ao dirigir." },
-            { icon: "🚫", title: "Nunca bloqueie áreas críticas", text: "Não bloqueie faixas, rampas ou equipamentos de emergência." },
-            { icon: "🚛", title: "Carga/descarga só nas docas", text: "Carga e descarga somente nas docas sinalizadas." },
-            { icon: "🟥", title: "Na Red Zone", text: "Nunca pessoa e empilhadeira juntos." },
-            { icon: "🅿️", title: "Parada segura", text: "Desligado, freio estacionário e trava-rodas." }
+          layout: "list",
+          kicker: "Conceitos",
+          title: "Acidente e doença: para consultar",
+          bullets: [
+            "Prevencionista: ocorrência não programada que causa lesão, dano material ou perda de tempo",
+            "Legal: a serviço da empresa, com morte ou redução da capacidade de trabalho",
+            "Equiparados: agressão, sabotagem, ofensa em disputa do trabalho, imprudência de colega e força maior",
+            "Também fora do local e do horário: serviço da empresa, viagem a serviço e trajeto casa-trabalho",
+            "Doença profissional: típica da atividade, como a tendinite em digitadores",
+            "Doença do trabalho: vem das condições do ambiente, como a surdez num local ruidoso",
+            "Não são: degenerativa, da idade, que não incapacita e endêmica, salvo exposição pelo trabalho"
           ],
-          transcript: "Regras de Trânsito Interno. Os motoristas e manobristas devem conduzir seus veículos de forma a proteger o pedestre. Velocidade máxima de vinte quilômetros por hora dentro da unidade. Pisca-alerta e faróis sempre ligados na circulação interna. Cinto obrigatório e somente condutor habilitado. Na faixa de pedestre, pare, olhe os dois lados e dê preferência ao pedestre, com contato visual. Proibido usar ou manusear celular ao dirigir. Nunca bloqueie áreas críticas: não bloqueie faixas, rampas ou equipamentos de emergência. Carga e descarga somente nas docas sinalizadas. Na Red Zone, nunca pessoa e empilhadeira ao mesmo tempo. Parada segura: desligado, freio estacionário e trava-rodas."
+          transcript: "Acidente, no conceito prevencionista, é ocorrência não programada que causa lesão, dano ou perda de tempo. No conceito legal, ocorre a serviço da empresa e reduz a capacidade de trabalho. A lei equipara agressão, imprudência de colega e força maior, e inclui o trajeto. Doença profissional é típica da atividade. Doença do trabalho vem do ambiente."
         },
         {
-          id: "nr11-m3-subida",
+          id: "nr05-m3-v-prev",
           type: "video",
           kicker: "Vídeo",
-          title: "Subida, Descida e Estacionamento Preventivo",
-          playerId: "panda-d986a0ab-fa62-49ce-9b50-afd32dc0e4a4",
-          embed: "https://player-vz-d35edf2a-8e7.tv.pandavideo.com.br/embed/?v=d986a0ab-fa62-49ce-9b50-afd32dc0e4a4",
-          transcript: "Vídeo. Subida, Descida e Estacionamento Preventivo. Normas de Trânsito Interno e Circulação. Assista ao vídeo sobre subida, descida e estacionamento preventivo. Avance quando concluir."
+          title: "Previdência Social e benefícios",
+          duration: "cerca de 1 min",
+          scene: "Da Lei Eloy Chaves à Seguridade Social",
+          brief: "Quem tem carteira assinada é filiado automaticamente. O auxílio-doença exige mais de quinze dias de incapacidade.",
+          transcript: "A Lei seis mil trezentos e sessenta e sete, de mil novecentos e setenta e seis, trata do seguro de acidentes do trabalho, a cargo do INSS. A Previdência começou com a Lei Eloy Chaves, em mil novecentos e vinte e três, e virou Seguridade Social em mil novecentos e oitenta e oito. Quem tem carteira assinada é filiado automaticamente. Os benefícios incluem aposentadorias, pensão por morte, auxílios, salário-família e salário-maternidade. O auxílio-doença é para quem fica incapaz por mais de quinze dias seguidos. O auxílio-acidente indeniza a sequela permanente. A aposentadoria por invalidez paga cem por cento do salário de benefício."
         },
         {
-          id: "nr11-m3-caracteristicas",
-          type: "video",
-          kicker: "Vídeo",
-          title: "Características Técnicas da Empilhadeira Retrátil",
-          playerId: "panda-90f62504-31df-474a-9eab-3d5c52a201b5",
-          embed: "https://player-vz-d35edf2a-8e7.tv.pandavideo.com.br/embed/?v=90f62504-31df-474a-9eab-3d5c52a201b5",
-          transcript: "Vídeo. Características Técnicas da Empilhadeira Retrátil. Normas de Trânsito Interno e Circulação. Assista ao vídeo sobre as características técnicas da empilhadeira retrátil. Avance quando concluir."
-        },
-        {
-          id: "nr11-m3-visibilidade",
+          id: "nr05-m3-beneficios",
           type: "content",
-          layout: "visibilidade",
-          kicker: "Visibilidade",
-          title: "Espelhos, Ré e Velocidade Máxima",
-          body: "Pessoas e operadores de empilhadeira: olhe sempre nos espelhos.",
-          mirrorImage: "img/ESPELHOS.png",
-          mirrorAlt: "Espelhos convexos de segurança",
-          mirrorCaption: "Pessoas e operadores de empilhadeira, olhe sempre nos espelhos.",
-          reverseImage: "img/andar re.png",
-          reverseAlt: "Empilhadeira transportando carga em marcha à ré",
-          reverseCaption: "Sempre que a empilhadeira estiver com materiais, o operador deve andar em ré.",
-          speedTitle: "Respeite a Velocidade Máxima",
-          speeds: [
-            { value: "20", unit: "km/h", label: "Veículos" },
-            { value: "10", unit: "km/h", label: "Empilhadeiras" }
+          layout: "list",
+          kicker: "Previdência",
+          title: "Benefícios para consultar",
+          bullets: [
+            "Evolução: Lei Eloy Chaves (1923) até a Seguridade Social (1988)",
+            "Obrigatórios: empregado, doméstico, avulso, contribuinte individual e segurado especial",
+            "Facultativo: sem outro regime, com 16 anos ou mais e inscrição",
+            "Aposentadorias: por idade, por invalidez, por tempo de contribuição e especial",
+            "Pensão por morte e pensão especial",
+            "Auxílio-doença: incapacidade por mais de 15 dias, comprovada em perícia",
+            "Auxílio-acidente: indenização por sequela que reduz a capacidade",
+            "Aposentadoria por invalidez: 100% do salário de benefício"
           ],
-          transcript: "Espelhos, Ré e Velocidade Máxima. Pessoas e operadores de empilhadeira, olhe sempre nos espelhos. Respeite a velocidade máxima: veículos, vinte quilômetros por hora; empilhadeiras, dez quilômetros por hora. Sempre que a empilhadeira estiver com materiais, o operador deve andar em ré."
+          transcript: "Benefícios da Previdência. Quem tem carteira é filiado automaticamente. O auxílio-doença cobre incapacidade por mais de quinze dias. O auxílio-acidente indeniza sequela permanente. A aposentadoria por invalidez paga cem por cento do salário de benefício. A pensão por morte vai aos dependentes."
         },
         {
-          id: "nr11-m3-centro-carga",
+          id: "nr05-m3-v-cat",
           type: "video",
           kicker: "Vídeo",
-          title: "Centro de Carga e Momento de Tombamento",
-          playerId: "panda-4907a184-80ef-4969-94c4-09987111fa26",
-          embed: "https://player-vz-d35edf2a-8e7.tv.pandavideo.com.br/embed/?v=4907a184-80ef-4969-94c4-09987111fa26",
-          transcript: "Vídeo. Centro de Carga e Momento de Tombamento. Normas de Trânsito Interno e Circulação. Assista ao vídeo sobre centro de carga e momento de tombamento. Avance quando concluir."
+          title: "Adicionais, CAT e responsabilidades",
+          duration: "cerca de 1 min",
+          scene: "Área de risco e o registro da ocorrência",
+          brief: "Periculosidade é trinta por cento. Insalubridade é quarenta, vinte ou dez. A CAT sai até o primeiro dia útil seguinte.",
+          transcript: "Atividade perigosa, com contato permanente com inflamáveis ou explosivos, dá adicional de periculosidade de trinta por cento sobre o salário. A insalubridade é de quarenta, vinte ou dez por cento, para os graus máximo, médio e mínimo, e deixa de existir quando o ambiente ou o EPI trazem o agente para dentro do limite. A CAT, Comunicação de Acidente do Trabalho, reconhece o acidente e a doença ocupacional. Ela é emitida no eSocial até o primeiro dia útil seguinte e, em caso de morte, na hora. A empresa responde pela proteção da saúde. Descumprir as normas é contravenção penal. Expor alguém a perigo é crime."
         },
         {
-          id: "nr11-m3-mecanismo",
-          type: "video",
-          kicker: "Vídeo",
-          title: "O Mecanismo Retrátil e o Triângulo de Estabilidade",
-          playerId: "panda-c2e63ea3-4507-4fea-8162-fd3ce06209f7",
-          embed: "https://player-vz-d35edf2a-8e7.tv.pandavideo.com.br/embed/?v=c2e63ea3-4507-4fea-8162-fd3ce06209f7",
-          transcript: "Vídeo. O Mecanismo Retrátil e o Triângulo de Estabilidade. Normas de Trânsito Interno e Circulação. Assista ao vídeo sobre o mecanismo retrátil e o triângulo de estabilidade. Avance quando concluir."
-        },
-        {
-          id: "nr11-m3-diagrama",
-          type: "video",
-          kicker: "Vídeo",
-          title: "Diagrama de Capacidade de Carga e Capacidade Residual",
-          playerId: "panda-1d98ef8d-a138-4e9f-b607-d9561d6117bc",
-          embed: "https://player-vz-d35edf2a-8e7.tv.pandavideo.com.br/embed/?v=1d98ef8d-a138-4e9f-b607-d9561d6117bc",
-          transcript: "Vídeo. Diagrama de Capacidade de Carga e Capacidade Residual. Normas de Trânsito Interno e Circulação. Assista ao vídeo sobre diagrama de capacidade de carga e capacidade residual. Avance quando concluir."
-        },
-        {
-          id: "nr11-m3-checklist",
-          type: "video",
-          kicker: "Vídeo",
-          title: "Checklist Pré-Uso da Empilhadeira Retrátil",
-          playerId: "panda-c375c798-aeab-41e7-bf9c-15b3b0bfec82",
-          embed: "https://player-vz-d35edf2a-8e7.tv.pandavideo.com.br/embed/?v=c375c798-aeab-41e7-bf9c-15b3b0bfec82",
-          transcript: "Vídeo. Checklist Pré-Uso da Empilhadeira Retrátil. Normas de Trânsito Interno e Circulação. Assista ao vídeo sobre o checklist pré-uso da empilhadeira retrátil. Avance quando concluir."
-        },
-        {
-          id: "nr11-m3-quiz",
-          type: "console",
-          title: "Quiz — Módulo 3",
-          body: "5 situações reais: velocidade, sinalização, cinto, cruzamentos e embarque. Toque na atitude correta.",
-          transcript: "Quiz do módulo 3. Cinco situações reais sobre velocidade, sinalização, cinto, cruzamentos e embarque. Acerte no mínimo três. Situação 1: Circulando sem carga, corredor livre. Qual a velocidade máxima? Situação 2: Como devem ficar os sinalizadores da empilhadeira nos corredores? Situação 3: Qual procedimento obrigatório de segurança pessoal antes de operar? Situação 4: Em cruzamento com visibilidade reduzida, o que fazer? Situação 5: Qual a forma correta de subir e descer da cabine?",
-          doneText: "Você concluiu as situações do Módulo 3.",
-          doneLabel: "Concluir",
-          minCorrect: 3,
+          id: "nr05-m3-cat",
+          type: "content",
+          layout: "defs",
+          kicker: "Lei",
+          title: "Adicionais, CAT e penas",
+          body: "O adicional de insalubridade acaba quando o controle ou o EPI traz o agente para dentro do limite de tolerância.",
           items: [
-            {
-              ask: "Circulando sem carga, corredor livre. Qual a velocidade máxima?",
-              hint: "A velocidade máxima é 20 km/h em toda a unidade.",
-              answer: "b",
-              options: [
-                { id: "a", text: "30 km/h, pois o corredor está livre" },
-                { id: "b", text: "20 km/h, o limite máximo na unidade" },
-                { id: "c", text: "Não há limite se o operador for experiente" }
-              ]
-            },
-            {
-              ask: "Como devem ficar os sinalizadores da empilhadeira nos corredores?",
-              hint: "Sinalização luminosa ativa em qualquer deslocamento.",
-              answer: "c",
-              options: [
-                { id: "a", text: "Apagados de dia, pois há luz natural" },
-                { id: "b", text: "Somente em áreas escuras ou externas" },
-                { id: "c", text: "Faróis e pisca-alerta sempre ativos" }
-              ]
-            },
-            {
-              ask: "Qual procedimento obrigatório de segurança pessoal antes de operar?",
-              hint: "Cinto obrigatório durante toda a condução.",
-              answer: "a",
-              options: [
-                { id: "a", text: "Afivelar o cinto e manter postura correta no assento" },
-                { id: "b", text: "Verificar apenas o nível de combustível/bateria" },
-                { id: "c", text: "Usar cinto somente em rampas ou áreas externas" }
-              ]
-            },
-            {
-              ask: "Em cruzamento com visibilidade reduzida, o que fazer?",
-              hint: "Reduzir, buzinar e observar espelhos antes de avançar.",
-              answer: "b",
-              options: [
-                { id: "a", text: "Acelerar para atravessar rápido" },
-                { id: "b", text: "Reduzir, buzinar repetidamente e observar espelhos convexos" },
-                { id: "c", text: "Manter a velocidade e confiar na preferência" }
-              ]
-            },
-            {
-              ask: "Qual a forma correta de subir e descer da cabine?",
-              hint: "Sempre use alças e degrau; nunca pule.",
-              answer: "b",
-              options: [
-                { id: "a", text: "Pular do assento para agilizar" },
-                { id: "b", text: "Usar as alças de apoio e o degrau integrado" },
-                { id: "c", text: "Descer de costas sem apoio" }
-              ]
-            }
-          ]
+            { tag: "Periculosidade", metric: "30%", title: "Inflamáveis ou explosivos", text: "Contato permanente em risco acentuado. Adicional sobre o salário." },
+            { tag: "Insalubridade", metric: "40·20·10", title: "Máximo, médio e mínimo", text: "Quarenta, vinte e dez por cento, nessa ordem." },
+            { tag: "CAT", metric: "1º dia", title: "Comunicação do acidente", text: "No eSocial até o primeiro dia útil seguinte. Em caso de morte, na hora." },
+            { tag: "Art. 132", metric: "3m–1a", title: "Expor a perigo", text: "Expor a vida ou a saúde de alguém a perigo: detenção de três meses a um ano." }
+          ],
+          transcript: "Periculosidade: trinta por cento sobre o salário, no contato permanente com inflamáveis ou explosivos. Insalubridade: quarenta por cento no grau máximo, vinte no médio e dez no mínimo. A CAT sai até o primeiro dia útil seguinte e, na morte, na hora. Expor alguém a perigo é crime, com detenção de três meses a um ano."
+        },
+        {
+          id: "nr05-m3-v-passos",
+          type: "video",
+          kicker: "Vídeo",
+          title: "Investigação: os primeiros passos",
+          duration: "cerca de 1 min",
+          scene: "Área isolada, sem feridos, e a equipe de investigação",
+          brief: "Investigar é descobrir o que gerou o erro, e não quem culpar. A reação inicial tem cinco passos.",
+          transcript: "Investigar não é procurar culpado. É descobrir o que gerou o erro, porque um erro humano tende a se repetir. A ação imediata contém o problema, a corretiva elimina a causa e a preventiva evita que ele aconteça. Quem se envolve avisa na hora o líder, a segurança do trabalho, a saúde ocupacional e o RH. Então: controle a cena, garanta os primeiros socorros, evite novos acidentes, isole o local e preserve as evidências. A equipe reúne envolvidos, testemunhas, o líder, o técnico de segurança e um membro da CIPA. A coleta segue os quatro Ps: posições, partes, papéis e pessoas."
+        },
+        {
+          id: "nr05-m3-equipe",
+          type: "content",
+          layout: "list",
+          kicker: "Investigação",
+          title: "Classificação, reação e equipe",
+          bullets: [
+            "Imediata: contém ou corrige. Corretiva: elimina a causa. Preventiva: evita um problema potencial",
+            "Classificação: com afastamento, sem afastamento, atendimento ambulatorial, incidente e desvio",
+            "1 controlar a cena · 2 primeiros socorros · 3 evitar acidentes secundários · 4 isolar · 5 preservar",
+            "Equipe: envolvidos, testemunhas, liderança, técnico de segurança e membro da CIPA",
+            "Nos casos graves, também o engenheiro de segurança",
+            "Quatro Ps: posições, partes, papéis e pessoas"
+          ],
+          transcript: "Investigação. A ação imediata contém, a corretiva elimina a causa e a preventiva evita a repetição. A reação inicial é controlar a cena, socorrer, evitar novos acidentes, isolar e preservar. A equipe reúne envolvidos, testemunhas, o líder, o técnico de segurança e um membro da CIPA. A coleta usa os quatro Ps: posições, partes, papéis e pessoas."
+        },
+        {
+          id: "nr05-m3-v-causas",
+          type: "video",
+          kicker: "Vídeo",
+          title: "Investigação: causas e plano de ação",
+          duration: "cerca de 1 min",
+          scene: "Brainstorming e o diagrama de Ishikawa",
+          brief: "Os porquês levam à causa raiz: aquela que, se retirada, evitaria o acidente.",
+          transcript: "Com os dados, a equipe faz um brainstorming: muitas ideias, rápidas, sem criticar. Depois vem a análise de convergência: cada ideia contribuiu para o acidente? Sim ou não. As ideias com sim vão para o diagrama de Ishikawa: máquina, método, material, mão de obra e meio ambiente. Os porquês levam à causa raiz. As causas imediatas são atitudes e condições inseguras. As causas básicas são fatores pessoais e organizacionais. O plano de ação define ações, responsáveis, prazos e custos. O relatório final reúne tudo, com a referência à CAT. Por fim, acompanhe se as ações foram eficazes e divulgue o resultado."
+        },
+        {
+          id: "nr05-m3-plano",
+          type: "content",
+          layout: "list",
+          kicker: "Causa raiz",
+          title: "Causas, plano e relatório",
+          bullets: [
+            "Brainstorming: muitas ideias, rápidas, sem criticar e sem se fixar numa só",
+            "Convergência: a ideia contribuiu? Sim ou não",
+            "Ishikawa: máquina, método, material, mão de obra e meio ambiente",
+            "Causa raiz: se retirada, o acidente não aconteceria",
+            "Imediatas: atitudes (pressa, excesso de confiança) e condições (improviso, manutenção ruim)",
+            "Básicas: fatores pessoais e organizacionais",
+            "Plano: ações, responsáveis, prazos, custo, treinamento e áreas parecidas",
+            "Relatório: descrição, análise, ações, CAT e assinaturas",
+            "Feche acompanhando a eficácia e divulgando o resultado"
+          ],
+          transcript: "Depois da coleta, a equipe faz brainstorming e a análise de convergência, sim ou não. O diagrama de Ishikawa organiza máquina, método, material, mão de obra e meio ambiente. Os porquês chegam à causa raiz. O plano define ações, responsáveis e prazos. O relatório referencia a CAT. No fim, acompanhe e divulgue."
+        },
+        {
+          id: "nr05-m3-quiz",
+          type: "quiz-intro",
+          icon: "≡",
+          title: "Monte a Sequência · investigação",
+          body: "Duas rodadas. Toque nos passos <strong>na ordem certa</strong>. A primeira é a reação inicial. A segunda vai da coleta à divulgação.",
+          count: 2,
+          minCorrect: 2,
+          transcript: "Monte a Sequência do módulo 3. Duas rodadas. Primeiro, a reação inicial ao acidente. Depois, da coleta de informações até a divulgação do resultado. Toque nos passos na ordem certa."
+        },
+        {
+          id: "nr05-m3-seq1",
+          type: "order",
+          time: 90,
+          title: "Rodada 1 · Reação inicial",
+          body: "Toque nos cinco passos na ordem em que a equipe deve agir.",
+          items: [
+            { key: "cena", rank: 1, text: "Controlar a situação do evento (cenário do acidente)" },
+            { key: "socorro", rank: 2, text: "Garantir os primeiros socorros" },
+            { key: "secundario", rank: 3, text: "Evitar acidentes secundários" },
+            { key: "isolar", rank: 4, text: "Isolar o local" },
+            { key: "provas", rank: 5, text: "Preservar as evidências" }
+          ],
+          transcript: "Monte a sequência da reação inicial. Controlar a cena, garantir os primeiros socorros, evitar acidentes secundários, isolar o local e preservar as evidências."
+        },
+        {
+          id: "nr05-m3-seq2",
+          type: "order",
+          time: 120,
+          title: "Rodada 2 · Da coleta à divulgação",
+          body: "Toque os passos na ordem da investigação, do dado bruto até a divulgação.",
+          items: [
+            { key: "ps", rank: 1, text: "Coletar as informações pelos 4 Ps" },
+            { key: "brain", rank: 2, text: "Fazer o brainstorming das possíveis causas" },
+            { key: "sim", rank: 3, text: "Fazer a análise de convergência (sim ou não)" },
+            { key: "ishi", rank: 4, text: "Montar o diagrama de Ishikawa" },
+            { key: "porques", rank: 5, text: "Aplicar os porquês até a causa raiz" },
+            { key: "plano", rank: 6, text: "Definir o plano de ação" },
+            { key: "rel", rank: 7, text: "Fechar o relatório final" },
+            { key: "aco", rank: 8, text: "Acompanhar as ações" },
+            { key: "div", rank: 9, text: "Divulgar o resultado" }
+          ],
+          transcript: "Monte a sequência da investigação. Coletar pelos quatro Ps, brainstorming, convergência, Ishikawa, porquês até a causa raiz, plano de ação, relatório, acompanhamento e divulgação."
         }
       ]
     },
@@ -549,696 +928,183 @@ window.QUESTION_SCREEN_SESSION = {
     /* ═══════════════ MÓDULO 4 ═══════════════ */
     {
       id: 4,
-      title: "Interação Máquina x Pedestre, Red Zone e Pontos Cegos",
-      objective: "Aplicar a regra de ouro da Red Zone, cruzamentos seguros e proteção contra pontos cegos.",
+      title: "Assédio e inclusão",
+      objective: "Assédio moral, assédio sexual, o que fazer, inclusão de pessoas com deficiência e o encerramento.",
       titleUnlock: {
-        title: "RED ZONE DOMINADA",
-        body: "Você aprendeu a coexistir com pedestres e a respeitar a Red Zone.",
+        title: "AMBIENTE DE RESPEITO",
+        body: "Você distinguiu o que é assédio do que é exigência profissional, e as dicas de inclusão.",
         icon: "✓"
       },
       screens: [
         {
-          id: "nr11-m4-capa",
+          id: "nr05-m4-capa",
           type: "cover",
-          image: "assets/fotos/capa-modulo4.png",
-          imageAlt: "Capa do módulo 4",
-          title: "Módulo 4 — Interação Máquina x Pedestre, Red Zone e Pontos Cegos",
-          subtitle: "Red Zone, cruzamentos e pontos cegos.",
-          transcript: "Início do Módulo 4. Interação Máquina e Pedestre, Red Zone e Pontos Cegos. Neste módulo você vai revisar a regra de ouro da Red Zone, a interação em cruzamentos, a proteção contra pontos cegos e a distância mínima de segurança."
+          image: "assets/fotos/capa.png",
+          imageAlt: "Ambiente de trabalho",
+          title: "Módulo 4 — Assédio e inclusão",
+          subtitle: "Assédio moral, assédio sexual e inclusão de pessoas com deficiência.",
+          transcript: "Início do Módulo 4. Assédio e inclusão. Assédio moral, assédio sexual, o que fazer e a inclusão de pessoas com deficiência."
         },
         {
-          id: "nr11-m4-redzone-video",
+          id: "nr05-m4-v-moral",
           type: "video",
           kicker: "Vídeo",
-          title: "A Regra de Ouro da Red Zone",
-          playerId: "panda-31877712-293e-46cf-bc9b-da2c4c2b8ef7",
-          embed: "https://player-vz-d35edf2a-8e7.tv.pandavideo.com.br/embed/?v=31877712-293e-46cf-bc9b-da2c4c2b8ef7",
-          transcript: "Vídeo. A Regra de Ouro da Red Zone. Interação Máquina e Pedestre, Red Zone e Pontos Cegos. Assista ao vídeo sobre a regra de ouro da Red Zone. Avance quando concluir."
+          title: "Assédio moral: o que é e como acontece",
+          duration: "cerca de 1 min",
+          scene: "Direções do assédio, sem encenar agressão",
+          brief: "É humilhação repetitiva e prolongada. Cobrar metas com respeito não é assédio.",
+          transcript: "Assédio moral é expor alguém a situações humilhantes e constrangedoras no trabalho, de forma repetitiva e prolongada. É uma conduta abusiva, que fere a dignidade e coloca a saúde em risco. Pode ser direto, com insultos e humilhação em público, ou indireto, com boatos, isolamento e exclusão. Pode ser interpessoal ou institucional, vertical, horizontal ou misto. Cobrar metas, aumentar o volume de trabalho ou usar ponto eletrônico não é assédio, a não ser que isso seja usado para punir ou desqualificar. Uma situação isolada pode gerar dano moral, mas o assédio exige repetição e a intenção de prejudicar."
         },
         {
-          id: "nr11-m4-cruzamentos",
-          type: "video",
-          kicker: "Vídeo",
-          title: "Interação em Cruzamentos e Pontos Cegos",
-          playerId: "panda-e5957fef-fa5b-4c70-af95-742adae56034",
-          embed: "https://player-vz-d35edf2a-8e7.tv.pandavideo.com.br/embed/?v=e5957fef-fa5b-4c70-af95-742adae56034",
-          transcript: "Vídeo. Interação em Cruzamentos e Pontos Cegos. Interação Máquina e Pedestre, Red Zone e Pontos Cegos. Assista ao vídeo sobre interação em cruzamentos e pontos cegos. Avance quando concluir."
-        },
-        {
-          id: "nr11-m4-pontoscegos",
+          id: "nr05-m4-situacoes",
           type: "content",
           layout: "list",
-          kicker: "Pontos cegos",
-          title: "Proteja-se dos Pontos Cegos",
-          body: "Ponto cego é a área onde o operador pode não te ver.",
+          kicker: "Assédio moral",
+          title: "Situações que caracterizam",
+          body: "Situação isolada pode causar dano moral, mas não é assédio: ele exige repetição, tempo prolongado e intenção de prejudicar.",
           bullets: [
-            "Coluna traseira esquerda do protetor superior",
-            "Estrutura superior (teto de proteção) e coluna central",
-            "Parte superior do mastro e estrutura frontal",
-            "Região atrás do mastro e do porta-garfos",
-            "Coluna dianteira direita do protetor superior",
-            "Coluna traseira direita do protetor superior (lado do operador)"
+            "Retirar a autonomia ou contestar todas as decisões",
+            "Sobrecarregar ou tirar o trabalho de alguém",
+            "Ignorar a presença, gritar ou passar tarefas humilhantes",
+            "Espalhar boatos, apelidos pejorativos e punições vexatórias",
+            "Isolar fisicamente ou falar só por bilhetes e terceiros",
+            "Regras só para uma pessoa, tarefas impossíveis ou prazos incompatíveis",
+            "Reter informações, vigilância excessiva e advertir sem motivo",
+            "Cobrar meta, usar ponto ou ter um ambiente simples não é assédio, se não servir para punir"
           ],
-          transcript: "Proteja-se dos Pontos Cegos. Ponto cego é a área onde o operador pode não te ver. Pontos cegos da máquina: coluna traseira esquerda do protetor superior; estrutura superior, ou teto de proteção, e coluna central; parte superior do mastro e estrutura frontal; região atrás do mastro e do porta-garfos; coluna dianteira direita do protetor superior; coluna traseira direita do protetor superior, no lado do operador."
+          transcript: "Assédio moral é humilhação repetitiva e prolongada, com intenção de prejudicar. Isolar, apelidar de forma pejorativa, espalhar boatos e impor punição vexatória caracterizam assédio. Cobrar metas e usar ponto eletrônico, com respeito, não é assédio."
         },
         {
-          id: "nr11-m4-vf",
-          type: "sort",
-          vf: true,
-          title: "Quiz — Módulo 4",
-          body: "Afirmações sobre distância de segurança e Red Zone. Acerte no mínimo 4 de 5.",
-          transcript: "Quiz do módulo 4. Cinco afirmações sobre distância de segurança e a regra de ouro da Red Zone. Acerte no mínimo quatro. Afirmação 1: Como pedestre, mantenha pelo menos quatro metros de qualquer empilhadeira ativa sem barreira física. Afirmação 2: É permitido caminhar por qualquer parte do corredor, desde que se preste atenção. Afirmação 3: É seguro parar no raio de giro da empilhadeira por poucos segundos. Afirmação 4: Na Red Zone, pessoa e empilhadeira ativa ao mesmo tempo por poucos segundos é aceitável. Afirmação 5: Se o pedestre invade a Red Zone, o operador deve parar e pedir a saída da área.",
-          time: 60,
-          minCorrect: 4,
-          left: { id: "falso", label: "Errado", icon: "E" },
-          right: { id: "verdadeiro", label: "Certo", icon: "C" },
-          items: [
-            {
-              text: "Como pedestre, mantenha pelo menos 4 metros de qualquer empilhadeira ativa sem barreira física.",
-              bin: "verdadeiro",
-              hint: "A regra dos 4 metros é a distância mínima segura."
-            },
-            {
-              text: "É permitido caminhar por qualquer parte do corredor, desde que se preste atenção.",
-              bin: "falso",
-              hint: "Pedestres circulam só pelas faixas e guias demarcadas."
-            },
-            {
-              text: "É seguro parar no raio de giro da empilhadeira por poucos segundos.",
-              bin: "falso",
-              hint: "Nunca pare no trajeto ou no raio de giro."
-            },
-            {
-              text: "Na Red Zone, pessoa e empilhadeira ativa ao mesmo tempo por poucos segundos é aceitável.",
-              bin: "falso",
-              hint: "Red Zone: nunca pessoa e máquina ativa juntas."
-            },
-            {
-              text: "Se o pedestre invade a Red Zone, o operador deve parar e pedir a saída da área.",
-              bin: "verdadeiro",
-              hint: "Pare imediatamente e só retome com a área livre."
-            }
-          ]
-        }
-      ]
-    },
-
-    /* ═══════════════ MÓDULO 5 ═══════════════ */
-    {
-      id: 5,
-      title: "Operações de Alta Complexidade, Ressuprimento de Picking e Docas",
-      objective: "Seguir o protocolo de aproximação no picking e evitar riscos com garfos elevados.",
-      titleUnlock: {
-        title: "PICKING E DOCAS",
-        body: "Você praticou aproximação segura e movimentação de alto risco.",
-        icon: "✓"
-      },
-      screens: [
-        {
-          id: "nr11-m5-capa",
-          type: "cover",
-          image: "assets/fotos/capa-modulo5.png",
-          imageAlt: "Capa do módulo 5",
-          title: "Módulo 5 — Operações de Alta Complexidade, Ressuprimento de Picking e Docas",
-          subtitle: "Picking, aproximação segura e riscos operacionais.",
-          transcript: "Início do Módulo 5. Operações de Alta Complexidade, Ressuprimento de Picking e Docas. Neste módulo você vai revisar o abastecimento do picking, o protocolo de aproximação segura, as regras de docas e os riscos de garfos elevados."
+          id: "nr05-m4-v-fazer",
+          type: "video",
+          kicker: "Vídeo",
+          title: "Assédio moral: causas, consequências e o que fazer",
+          duration: "cerca de 1 min",
+          scene: "Apoio entre colegas e canais de denúncia",
+          brief: "Anote data, hora, local e testemunhas. Comunique o setor responsável. Se presenciar, apoie e testemunhe.",
+          transcript: "As causas vêm do abuso de poder, do despreparo da chefia, da busca cega por metas, da rivalidade e da cultura autoritária. Para a vítima, traz dores, pressão alta, insônia, isolamento, depressão e esgotamento. Para a empresa, menos produtividade, mais erros, acidentes, faltas e indenizações. A prevenção é informação: código de ética, palestras, tratamento justo e canais seguros de denúncia. Se for vítima, anote tudo, com data, hora, local e testemunhas, busque apoio e comunique o setor responsável, o superior do assediador ou a ouvidoria. Se não resolver, procure o sindicato ou a Justiça. Se presenciar, ofereça apoio, seja testemunha e comunique."
         },
         {
-          id: "nr11-m5-picking",
+          id: "nr05-m4-fazer",
           type: "content",
-          layout: "defs",
-          image: "img/picking-abastecimento.jpg",
-          imageAlt: "Empilhadeira no corredor de abastecimento avançando até a célula de picking, onde um trabalhador está abaixado",
-          kicker: "Picking",
-          title: "Abastecimento do Picking",
-          body: "O ressuprimento parece simples, mas fora das regras pode causar acidentes graves.",
+          layout: "roles",
+          kicker: "O que fazer",
+          title: "Prevenção e encaminhamento",
           items: [
-            {
-              tag: "Risco",
-              metric: "!",
-              title: "Prensamento entre paletes",
-              text: "Pessoas são prensadas no ressuprimento quando a visão do operador é obstruída."
-            },
-            {
-              tag: "Causa",
-              metric: "👁",
-              title: "Campo de visão limitado",
-              text: "Paletes e pessoas abaixadas ficam fora do campo de visão do operador."
-            },
-            {
-              tag: "Cenário",
-              metric: "→",
-              title: "Corredor de abastecimento",
-              text: "A empilhadeira avança até a célula de picking, onde pode haver trabalhador abaixado."
-            }
+            { tag: "Vítima", title: "Registrar e comunicar", text: "Anote data, hora, local e testemunhas. Busque apoio. Comunique o setor, o superior do assediador ou a ouvidoria." },
+            { tag: "Colegas", title: "Apoiar e testemunhar", text: "Ofereça apoio, disponha-se a testemunhar e comunique o que presenciou." },
+            { tag: "Empresa", title: "Prevenir", text: "Código de ética, palestras, avaliação dos riscos psicossociais e canal seguro de denúncia." },
+            { tag: "Se não resolver", title: "Sindicato ou Justiça", text: "O encaminhamento interno vem primeiro. Depois, sindicato ou ação judicial." }
           ],
-          transcript: "Abastecimento do Picking. O processo de ressuprir o picking parece simples, mas se não for executado seguindo as regras, pode causar graves acidentes. Pessoas são prensadas entre paletes no momento do ressuprimento porque a visão do operador é obstruída por paletes, principalmente quando as pessoas estão abaixadas. No corredor de abastecimento, a empilhadeira avança até a célula de picking, onde pode haver trabalhador abaixado fora do campo de visão."
+          transcript: "Se for vítima, anote data, hora, local e testemunhas, busque apoio e comunique o setor responsável, o superior do assediador ou a ouvidoria. Se presenciar, apoie, testemunhe e comunique. A prevenção passa por código de ética, informação e canal de denúncia."
         },
         {
-          id: "nr11-m5-picking-video",
+          id: "nr05-m4-v-sexual",
           type: "video",
           kicker: "Vídeo",
-          title: "Protocolo de Aproximação Segura no Picking",
-          playerId: "panda-7eb9db7d-c2d4-4f71-8d95-9bae0d480fb1",
-          embed: "https://player-vz-d35edf2a-8e7.tv.pandavideo.com.br/embed/?v=7eb9db7d-c2d4-4f71-8d95-9bae0d480fb1",
-          transcript: "Vídeo. Protocolo de Aproximação Segura no Picking. Operações de Alta Complexidade, Ressuprimento de Picking e Docas. Assista ao vídeo sobre o protocolo de aproximação segura no picking. Avance quando concluir."
+          title: "Assédio sexual",
+          duration: "cerca de 1 min",
+          scene: "O instrutor explica, sem encenar o assédio",
+          brief: "Diferente do assédio moral, um único ato já basta. A culpa é sempre do agressor.",
+          transcript: "Assédio sexual é toda conduta indesejada de natureza sexual que restringe a liberdade sexual da vítima. Diferente do assédio moral, um único ato já basta. São exemplos insinuações, piadas de duplo sentido, contato físico não desejado, convites impertinentes e pedidos de favores sexuais. Por chantagem, quando aceitar ou recusar influencia uma decisão sobre o trabalho: é crime, com um a dois anos de detenção. Por intimidação, entre colegas, quando cria um ambiente hostil. A culpa nunca é da vítima. A prevenção passa por educação e fiscalização. Se acontecer, registre, busque apoio e denuncie."
         },
         {
-          id: "nr11-m5-aproximacao",
+          id: "nr05-m4-sexual",
           type: "content",
-          layout: "defs",
-          kicker: "Protocolo",
-          title: "A Regra Inicial de Ouro",
-          body: "Nunca se aproxime de uma empilhadeira em movimento. Mantenha 4 metros e faça contato visual.",
-          items: [
-            {
-              tag: "Passo 1",
-              metric: "1",
-              title: "Parada total",
-              text: "A empilhadeira deve estar completamente estática."
-            },
-            {
-              tag: "Passo 2",
-              metric: "2",
-              title: "Garfos no solo",
-              text: "Os garfos devem ser baixados e deitados planos contra o chão."
-            },
-            {
-              tag: "Passo 3",
-              metric: "3",
-              title: "Motor desligado",
-              text: "Desligue o motor e retire a chave de ignição."
-            }
+          layout: "list",
+          kicker: "Assédio sexual",
+          title: "Lei, consequências e prevenção",
+          bullets: [
+            "Atinge a liberdade sexual. No moral, o alvo é a dignidade psíquica",
+            "Um único ato já basta",
+            "Por chantagem: a decisão sobre o trabalho depende de aceitar ou recusar. Crime do art. 216-A, detenção de 1 a 2 anos",
+            "Por intimidação: ambiente hostil entre colegas, inclusive piadas e mensagens de conteúdo sexual",
+            "A culpa é sempre do agressor, nunca do jeito ou da roupa da vítima",
+            "A vítima pode pedir rescisão indireta e reparação dos danos",
+            "O agressor comete falta grave e responde na Justiça",
+            "Prevenção: educação, fiscalização e um canal simples e seguro"
           ],
-          transcript: "A Regra Inicial de Ouro. Nunca se aproxime de uma empilhadeira em movimento. Mantenha-se à distância segura de quatro metros e faça contato visual com o condutor. O pedestre só pode se aproximar após três passos: parada total da empilhadeira; descida completa dos garfos até o solo, planos contra o chão; e desligamento do motor com retirada da chave de ignição."
+          transcript: "Assédio sexual é conduta indesejada de natureza sexual. Um único ato basta. Por chantagem, quando a decisão de trabalho depende de aceitar ou recusar, é crime, com detenção de um a dois anos. Por intimidação, cria um ambiente hostil. A culpa é sempre do agressor. Registre, busque apoio e denuncie."
         },
         {
-          id: "nr11-m5-doca",
+          id: "nr05-m4-v-inclusao",
+          type: "video",
+          kicker: "Vídeo",
+          title: "Inclusão de pessoas com deficiência",
+          duration: "cerca de 1 min",
+          scene: "Convivência natural no trabalho",
+          brief: "A pessoa com deficiência é uma pessoa, não uma sigla. Pergunte qual é a melhor forma de ajudar.",
+          transcript: "Inclusão é promover acessibilidade e boas relações. Não é negar as diferenças, mas fazer as adaptações necessárias, nos espaços e com ajudas técnicas, além de comunicar, sensibilizar e capacitar as equipes. Antes de tudo, a pessoa com deficiência é uma pessoa, com história, família e habilidades. O que impede a participação são o preconceito e as barreiras. Quer ajudar? Pergunte qual é a melhor forma. Não se ofenda se a ajuda for recusada. Não subestime nem superestime ninguém. Deficiência é uma condição, e não uma doença. A inclusão oferece igualdade de oportunidades."
+        },
+        {
+          id: "nr05-m4-dicas",
           type: "content",
-          layout: "dock",
-          kicker: "Docas",
-          title: "Chaves, Motorista e Área Segura",
-          body: "Durante carga ou descarga, o protocolo evita que o veículo saia antes da hora e que alguém entre na área de manobra.",
-          steps: [
-            {
-              tag: "Chaves",
-              title: "Fora da ignição",
-              text: "As chaves do caminhão nunca ficam na ignição nem com o motorista.",
-              note: "Com a chave na ignição, o veículo pode sair no meio da carga ou da descarga."
-            },
-            {
-              tag: "Guarda",
-              title: "Equipe de expedição",
-              text: "As chaves ficam sob guarda da equipe de expedição.",
-              note: "Quem guarda a chave é a expedição, não o motorista do caminhão."
-            },
-            {
-              tag: "Espera",
-              title: "Área segura",
-              text: "O motorista externo aguarda na área segura demarcada para pedestres.",
-              note: "Ele espera o fim da operação fora da manobra, na área de pedestres."
-            },
-            {
-              tag: "Proibido",
-              title: "Red Zone livre",
-              text: "Proibido caminhar pela Red Zone ou baia operacional durante manobras.",
-              note: "Enquanto a empilhadeira manobra, essas áreas ficam sem pedestres."
-            },
-            {
-              tag: "Ordem",
-              title: "Organização",
-              text: "Organização gera segurança.",
-              note: "Cada pessoa no seu lugar deixa a operação previsível."
-            }
+          layout: "list",
+          kicker: "Inclusão",
+          title: "Cinco dicas",
+          items: [
+            { n: "1", title: "Pergunte", text: "Sempre que quiser ajudar, pergunte a melhor forma." },
+            { n: "2", title: "Respeite a recusa", text: "Não se ofenda se a oferta for recusada." },
+            { n: "3", title: "Na medida", text: "Não subestime nem superestime as capacidades." },
+            { n: "4", title: "Naturalidade", text: "Bom senso e naturalidade são essenciais." },
+            { n: "5", title: "Condição", text: "Deficiência é uma condição, e não uma enfermidade." }
           ],
-          transcript: "Chaves, Motorista e Área Segura. Durante carga ou descarga, o protocolo evita que o veículo saia antes da hora e que alguém entre na área de manobra. As chaves do caminhão nunca devem permanecer na ignição ou sob a posse do motorista. Elas devem ser recolhidas e mantidas sob a guarda da equipe de expedição. O motorista externo deve aguardar o fim da operação na área segura demarcada para pedestres. É proibido caminhar pela Red Zone ou pela baia operacional enquanto as empilhadeiras realizam as manobras de carga. Organização gera segurança."
+          transcript: "Dicas de inclusão. Pergunte a melhor forma de ajudar. Não se ofenda se a ajuda for recusada. Não subestime nem superestime. Use bom senso e naturalidade. Deficiência é uma condição, e não uma doença."
         },
         {
-          id: "nr11-m5-garfos",
-          type: "video",
-          kicker: "Vídeo",
-          title: "Riscos de Garfos Elevados e Movimentações Práticas",
-          playerId: "panda-52a1806d-7ed6-4d6c-94b3-64bbce150eac",
-          embed: "https://player-vz-d35edf2a-8e7.tv.pandavideo.com.br/embed/?v=52a1806d-7ed6-4d6c-94b3-64bbce150eac",
-          transcript: "Vídeo. Riscos de Garfos Elevados e Movimentações Práticas. Operações de Alta Complexidade, Ressuprimento de Picking e Docas. Assista ao vídeo sobre riscos de garfos elevados e movimentações práticas. Avance quando concluir."
-        },
-        {
-          id: "nr11-m5-quiz",
-          type: "console",
-          title: "Quiz — Módulo 5",
-          body: "5 situações: picking, aproximação, conversa com operador, docas e garfos. Escolha a atitude correta.",
-          transcript: "Quiz do módulo 5. Cinco situações sobre picking, aproximação, docas e garfos elevados. Acerte no mínimo três. Situação 1: Ressuprir picking com palete alto cobrindo a visão, qual o maior risco? Situação 2: Qual o protocolo inegociável ao aproximar-se para abastecer o picking? Situação 3: Pedestre precisa falar com operador em atividade, o que fazer? Situação 4: O que é obrigatório antes e durante carga e descarga na doca? Situação 5: Qual a regra sobre garfos ao trafegar?",
-          doneText: "Você concluiu as situações do Módulo 5.",
-          doneLabel: "Concluir",
-          minCorrect: 3,
-          items: [
-            {
-              ask: "Ressuprir picking com palete alto cobrindo a visão — qual o maior risco?",
-              hint: "Paletes volumosos/altos bloqueiam a visão; atenção duplicada.",
-              answer: "b",
-              options: [
-                { id: "a", text: "Não interfere se a velocidade for baixa" },
-                { id: "b", text: "Cargas altas bloqueiam a visão e podem esmagar o ajudante" },
-                { id: "c", text: "Só é risco se não houver iluminação" }
-              ]
-            },
-            {
-              ask: "Protocolo inegociável ao aproximar-se para abastecer o picking?",
-              hint: "Ajudante para, sai e autoriza com o braço erguido.",
-              answer: "a",
-              options: [
-                { id: "a", text: "Lento, alinhado, buzinar; entrar só quando o ajudante sair e levantar o braço" },
-                { id: "b", text: "Entrar rápido buzinando uma vez" },
-                { id: "c", text: "Esperar o ajudante continuar na baia" }
-              ]
-            },
-            {
-              ask: "Pedestre precisa falar com operador em atividade. O que fazer?",
-              hint: "Distância 4 m + parada, garfos no solo, desligar e retirar a chave.",
-              answer: "c",
-              options: [
-                { id: "a", text: "Aproximar-se pela lateral com a máquina em movimento" },
-                { id: "b", text: "Bater no mastro para chamar atenção" },
-                { id: "c", text: "Manter 4 m; só após parada total, garfos no solo, motor off e chave retirada" }
-              ]
-            },
-            {
-              ask: "O que é obrigatório antes/durante carga e descarga na doca?",
-              hint: "Veículo calçado; chaves com a expedição; motorista fora da Red Zone.",
-              answer: "b",
-              options: [
-                { id: "a", text: "Motorista na cabine com o motor ligado" },
-                { id: "b", text: "Freio, motor off, calços, chaves com a expedição e motorista na área segura" },
-                { id: "c", text: "Calço de um lado basta" }
-              ]
-            },
-            {
-              ask: "Qual a regra sobre garfos ao trafegar?",
-              hint: "Garfos elevados causam tombamento; nunca elevar pessoas.",
-              answer: "c",
-              options: [
-                { id: "a", text: "Pode dirigir com garfos elevados se o corredor estiver livre" },
-                { id: "b", text: "Empurrar carga de lado com os garfos é permitido" },
-                { id: "c", text: "Proibido dirigir com garfos/cargas elevados, passar sob garfos ou elevar pessoas" }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-
-    /* ═══════════════ MÓDULO 6 ═══════════════ */
-    {
-      id: 6,
-      title: "Abastecimento (Pit Stop), Zoneamento de Risco e Comportamento",
-      objective: "Dominar regras do Pit Stop, proibições, troca de bateria e conclusão da NR 11.",
-      titleUnlock: {
-        title: "PIT STOP SEGURO",
-        body: "Você concluiu abastecimento, bateria e compromisso com a segurança.",
-        icon: "✓"
-      },
-      screens: [
-        {
-          id: "nr11-m6-capa",
-          type: "cover",
-          image: "assets/fotos/capa-modulo6.png",
-          imageAlt: "Capa do módulo 6",
-          title: "Módulo 6 — Abastecimento (Pit Stop), Zoneamento de Risco e Comportamento",
-          subtitle: "Pit Stop, bateria tracionária e conduta operacional.",
-          transcript: "Início do Módulo 6. Abastecimento, Zoneamento de Risco e Comportamento. Neste módulo você vai revisar as regras do Pit Stop, o zoneamento do armazém, a troca da bateria tracionária, condições adversas de luz e a tolerância zero a brincadeiras."
-        },
-        {
-          id: "nr11-m6-pitstop",
-          type: "video",
-          kicker: "Vídeo",
-          title: "O Pit Stop e as Regras de Entrada",
-          playerId: "panda-d3fb5a02-92d5-4fd2-bba1-d168a37901f4",
-          embed: "https://player-vz-d35edf2a-8e7.tv.pandavideo.com.br/embed/?v=d3fb5a02-92d5-4fd2-bba1-d168a37901f4",
-          transcript: "Vídeo. O Pit Stop e as Regras de Entrada. Abastecimento, Zoneamento de Risco e Comportamento. Assista ao vídeo sobre o Pit Stop e as regras de entrada. Avance quando concluir."
-        },
-        {
-          id: "nr11-m6-guia",
-          type: "content",
-          layout: "guide",
-          kicker: "Pit Stop",
-          title: "Guia Rápido de Segurança do Pit Stop",
-          body: "A baia de abastecimento de GLP e baterias é uma das zonas de maior risco químico e de explosão.",
-          items: [
-            {
-              tag: "Fila",
-              title: "Um por vez",
-              text: "Apenas um equipamento por vez na baia — aguarde na fila recuada."
-            },
-            {
-              tag: "Operador",
-              title: "Estacionar e desligar",
-              text: "O operador estaciona, desliga e puxa o freio. Nada além disso."
-            },
-            {
-              tag: "Técnico",
-              title: "Só habilitado",
-              text: "Troca de cilindro ou conexão de baterias: só o técnico habilitado."
-            },
-            {
-              tag: "Saída",
-              title: "Sempre livres",
-              text: "As saídas do Pit Stop precisam ficar sempre livres."
-            },
-            {
-              tag: "Proibido",
-              title: "Sem fogo",
-              text: "Proibido fumar ou qualquer chama exposta.",
-              tone: "ban"
-            },
-            {
-              tag: "Proibido",
-              title: "Sem celular",
-              text: "Proibido celular ou dispositivo eletrônico ligado.",
-              tone: "ban"
-            }
-          ],
-          transcript: "Guia rápido de segurança do Pit Stop. A baia de abastecimento de G L P e baterias é uma das zonas de maior risco químico e de explosão. Permitido apenas um equipamento por vez: aguarde na fila recuada. O operador deve apenas estacionar, desligar e puxar o freio. A troca de cilindro ou conexão de baterias é responsabilidade do técnico habilitado. As saídas do Pit Stop precisam ficar sempre livres. Proibido fumar ou qualquer chama exposta. Proibido celular ou dispositivo eletrônico ligado."
-        },
-        {
-          id: "nr11-m6-zonas",
-          type: "content",
-          layout: "zones",
-          image: "img/MAPEAMENTO.png",
-          imageAlt: "Mapa do armazém com zonas vermelha, amarela e verde de circulação",
-          title: "Onde cada máquina e pessoa deve circular",
-          body: "Para evitar colisões e atropelamentos, o armazém é dividido em três setores de fluxo. Conhecer e respeitar essas barreiras invisíveis é um dever de todos.",
-          highlight: "três setores de fluxo",
-          items: [
-            {
-              tone: "red",
-              title: "Zonas de movimentação de empilhadeira",
-              risk: "Risco altíssimo",
-              text: "Pedestres e ajudantes proibidos, salvo com bloqueio."
-            },
-            {
-              tone: "yellow",
-              title: "Zonas de operações mistas",
-              risk: "Risco médio",
-              text: "Só ajudantes com paleteiras e conferentes."
-            },
-            {
-              tone: "green",
-              title: "Zonas de paleteiras e pedestres",
-              risk: "Risco baixo",
-              text: "Empilhadeiras motorizadas proibidas nestas vias."
-            }
-          ],
-          transcript: "Onde cada máquina e pessoa deve circular. Para evitar colisões e atropelamentos, o armazém é dividido em três setores de fluxo. Conhecer e respeitar essas barreiras invisíveis é um dever de todos. Zona vermelha: movimentação de empilhadeira, risco altíssimo; pedestres e ajudantes proibidos, salvo com bloqueio. Zona amarela: operações mistas, risco médio; só ajudantes com paleteiras e conferentes. Zona verde: paleteiras e pedestres, risco baixo; empilhadeiras motorizadas são proibidas nestas vias."
-        },
-        {
-          id: "nr11-m6-bateria1",
-          type: "video",
-          kicker: "Vídeo",
-          title: "Troca da Bateria Tracionária da Retrátil em Dupla",
-          playerId: "panda-7c82f958-8db1-41b9-9339-de40ba299fbb",
-          embed: "https://player-vz-d35edf2a-8e7.tv.pandavideo.com.br/embed/?v=7c82f958-8db1-41b9-9339-de40ba299fbb",
-          transcript: "Vídeo. Troca da Bateria Tracionária da Retrátil em Dupla. Abastecimento, Zoneamento de Risco e Comportamento. Assista ao vídeo sobre a troca da bateria tracionária da retrátil em dupla. Avance quando concluir."
-        },
-        {
-          id: "nr11-m6-bateria2",
-          type: "video",
-          kicker: "Vídeo",
-          title: "Passo a Passo da Substituição Física da Bateria",
-          playerId: "panda-aacfd4cf-2657-4cad-8c72-a6d14f2ecb03",
-          embed: "https://player-vz-d35edf2a-8e7.tv.pandavideo.com.br/embed/?v=aacfd4cf-2657-4cad-8c72-a6d14f2ecb03",
-          transcript: "Vídeo. Passo a Passo da Substituição Física da Bateria. Abastecimento, Zoneamento de Risco e Comportamento. Assista ao vídeo sobre o passo a passo da substituição física da bateria. Avance quando concluir."
-        },
-        {
-          id: "nr11-m6-bateria3",
-          type: "video",
-          kicker: "Vídeo",
-          title: "Riscos Químicos, Eletrólito e Formulário de Controle",
-          playerId: "panda-ad4d725d-ee54-4d55-8454-38108bde70fa",
-          embed: "https://player-vz-d35edf2a-8e7.tv.pandavideo.com.br/embed/?v=ad4d725d-ee54-4d55-8454-38108bde70fa",
-          transcript: "Vídeo. Riscos Químicos, Eletrólito e Formulário de Controle. Abastecimento, Zoneamento de Risco e Comportamento. Assista ao vídeo sobre riscos químicos, eletrólito e formulário de controle. Avance quando concluir."
-        },
-        {
-          id: "nr11-m6-luz",
-          type: "video",
-          kicker: "Vídeo",
-          title: "Condições Adversas de Luz e Ofuscamento",
-          playerId: "panda-5aeb03b3-4d32-4283-8121-8253891fa80b",
-          embed: "https://player-vz-d35edf2a-8e7.tv.pandavideo.com.br/embed/?v=5aeb03b3-4d32-4283-8121-8253891fa80b",
-          transcript: "Vídeo. Condições Adversas de Luz e Ofuscamento. Abastecimento, Zoneamento de Risco e Comportamento. Assista ao vídeo sobre condições adversas de luz e ofuscamento. Avance quando concluir."
-        },
-        {
-          id: "nr11-m6-tolerancia",
-          type: "video",
-          kicker: "Vídeo",
-          title: "Comportamento e a Tolerância Zero a Brincadeiras",
-          playerId: "panda-9105c2b0-bad6-44d8-81a7-395606c693da",
-          embed: "https://player-vz-d35edf2a-8e7.tv.pandavideo.com.br/embed/?v=9105c2b0-bad6-44d8-81a7-395606c693da",
-          transcript: "Vídeo. Comportamento e a Tolerância Zero a Brincadeiras. Abastecimento, Zoneamento de Risco e Comportamento. Assista ao vídeo sobre comportamento e a tolerância zero a brincadeiras. Avance quando concluir."
-        },
-        {
-          id: "nr11-m6-conclusao",
-          type: "video",
-          kicker: "Vídeo",
-          title: "Conclusão da NR 11 e Compromisso com a Vida",
-          playerId: "panda-4c4b06d1-5a44-4367-9fd0-cb7a23996d08",
-          embed: "https://player-vz-d35edf2a-8e7.tv.pandavideo.com.br/embed/?v=4c4b06d1-5a44-4367-9fd0-cb7a23996d08",
-          transcript: "Vídeo. Conclusão da NR 11 e Compromisso com a Vida. Abastecimento, Zoneamento de Risco e Comportamento. Assista ao vídeo sobre a conclusão da NR 11 e o compromisso com a vida. Avance quando concluir."
-        },
-        {
-          id: "nr11-m6-vf",
-          type: "sort",
-          vf: true,
-          title: "Verdadeiro ou falso — Módulo 6",
-          body: "4 frases simples sobre Pit Stop e zoneamento. Acerte no mínimo 3.",
-          transcript: "Desafio do módulo 6. Quatro frases sobre Pit Stop e zoneamento. Acerte no mínimo três. Afirmação 1: No Pit Stop, só pode entrar uma empilhadeira por vez. Afirmação 2: Na zona vermelha, pedestres podem circular junto com a empilhadeira. Afirmação 3: É proibido fumar ou usar celular ligado na baia de abastecimento. Afirmação 4: Com a bateria em cerca de vinte por cento, pode continuar até a máquina parar.",
-          time: 60,
-          minCorrect: 3,
-          left: { id: "falso", label: "Falso", icon: "F" },
-          right: { id: "verdadeiro", label: "Verdadeiro", icon: "V" },
-          items: [
-            {
-              text: "No Pit Stop, só pode entrar uma empilhadeira por vez.",
-              bin: "verdadeiro",
-              hint: "A baia recebe um equipamento por vez."
-            },
-            {
-              text: "Na zona vermelha, pedestres podem circular junto com a empilhadeira.",
-              bin: "falso",
-              hint: "Na zona vermelha, pedestres são proibidos, salvo com bloqueio."
-            },
-            {
-              text: "É proibido fumar ou usar celular ligado na baia de abastecimento.",
-              bin: "verdadeiro",
-              hint: "Na baia não pode fogo, chama nem celular ligado."
-            },
-            {
-              text: "Com a bateria em cerca de 20%, pode continuar até a máquina parar.",
-              bin: "falso",
-              hint: "Com cerca de 20%, encaminhe o equipamento para recarga."
-            }
-          ]
-        }
-      ]
-    },
-
-    /* ═══════════════ MÓDULO 7 ═══════════════ */
-    {
-      id: 7,
-      title: "NR 12 — Segurança no Trabalho em Máquinas e Equipamentos",
-      objective: "Complementar a capacitação com a NR 12: objetivos, deveres, riscos e boas práticas.",
-      titleUnlock: {
-        title: "NR 12 CONCLUÍDA",
-        body: "Você finalizou o conteúdo complementar de segurança em máquinas.",
-        icon: "✓"
-      },
-      screens: [
-        {
-          id: "nr11-m7-capa",
-          type: "cover",
-          image: "assets/fotos/capafinal.png",
-          imageAlt: "Capa do módulo 7",
-          title: "Módulo 7 — NR 12 Segurança no Trabalho em Máquinas e Equipamentos",
-          subtitle: "Objetivo da NR 12, deveres, riscos e boas práticas.",
-          transcript: "Início do Módulo 7. NR 12, Segurança no Trabalho em Máquinas e Equipamentos. Neste módulo você vai revisar o objetivo da NR 12, os deveres do operador, os quatro pilares de responsabilidade, os riscos mecânicos e elétricos, os sistemas de proteção e as boas práticas."
-        },
-        {
-          id: "nr11-m7-objetivo",
-          type: "video",
-          kicker: "Vídeo",
-          title: "O que é a NR 12 e o seu Objetivo",
-          playerId: "panda-ae6cb1b3-6556-4268-aa87-3d7f408eb99e",
-          embed: "https://player-vz-d35edf2a-8e7.tv.pandavideo.com.br/embed/?v=ae6cb1b3-6556-4268-aa87-3d7f408eb99e",
-          transcript: "Vídeo. O que é a NR 12 e o seu Objetivo. Segurança no Trabalho em Máquinas e Equipamentos. Assista ao vídeo sobre o que é a NR 12 e o seu objetivo. Avance quando concluir."
-        },
-        {
-          id: "nr11-m7-deveres",
-          type: "video",
-          kicker: "Vídeo",
-          title: "Os Deveres e Responsabilidades do Operador",
-          playerId: "panda-8f02a2b8-accc-4aae-a2cd-dcd4c819c319",
-          embed: "https://player-vz-d35edf2a-8e7.tv.pandavideo.com.br/embed/?v=8f02a2b8-accc-4aae-a2cd-dcd4c819c319",
-          transcript: "Vídeo. Os Deveres e Responsabilidades do Operador. Segurança no Trabalho em Máquinas e Equipamentos. Assista ao vídeo sobre os deveres e responsabilidades do operador. Avance quando concluir."
-        },
-        {
-          id: "nr11-m7-pilares",
-          type: "content",
-          layout: "defs",
-          kicker: "NR 12",
-          title: "Os Quatro Pilares de Responsabilidade",
-          body: "A sua atitude determina a segurança de todos. A NR 12 estabelece quatro responsabilidades diárias.",
-          items: [
-            {
-              tag: "1",
-              metric: "✓",
-              title: "Inspeção diária",
-              text: "Verifique o estado mecânico e os sistemas de segurança antes de iniciar o turno."
-            },
-            {
-              tag: "2",
-              metric: "!",
-              title: "Comunicação de falhas",
-              text: "Barulho estranho, mau funcionamento ou falha: não opere. Comunique o supervisor."
-            },
-            {
-              tag: "3",
-              metric: "kg",
-              title: "Respeito à capacidade",
-              text: "Nunca exceda o limite máximo de carga da placa do fabricante."
-            },
-            {
-              tag: "4",
-              metric: "PO",
-              title: "Procedimentos internos",
-              text: "Siga tráfego, manuseio e segurança definidos pela empresa."
-            }
-          ],
-          transcript: "Os quatro pilares de responsabilidade do operador. A sua atitude determina a segurança de todos. A NR 12 estabelece quatro responsabilidades diárias. Primeiro: inspeção diária do estado mecânico e dos sistemas de segurança antes de iniciar o turno. Segundo: comunicação de falhas; barulho estranho, mau funcionamento ou falha, não opere e comunique o supervisor. Terceiro: respeito absoluto à capacidade; nunca exceda o limite máximo de carga da placa do fabricante. Quarto: seguir os procedimentos internos de tráfego, manuseio e segurança da empresa."
-        },
-        {
-          id: "nr11-m7-riscos",
-          type: "video",
-          kicker: "Vídeo",
-          title: "Identificando os Riscos Mecânicos e Elétricos",
-          playerId: "panda-c0348109-5160-401f-9ed9-2ecdd39da5f0",
-          embed: "https://player-vz-d35edf2a-8e7.tv.pandavideo.com.br/embed/?v=c0348109-5160-401f-9ed9-2ecdd39da5f0",
-          transcript: "Vídeo. Identificando os Riscos Mecânicos e Elétricos. Segurança no Trabalho em Máquinas e Equipamentos. Assista ao vídeo sobre identificação dos riscos mecânicos e elétricos. Avance quando concluir."
-        },
-        {
-          id: "nr11-m7-protecao",
-          type: "content",
-          layout: "guide",
-          kicker: "Proteção",
-          title: "Sistemas de Proteção e Regras de Proteção Física",
-          body: "Nunca neutralize, altere ou opere com dispositivo de segurança desligado ou danificado.",
-          items: [
-            {
-              tag: "Estrutura",
-              title: "Grade superior",
-              text: "Resguarda a cabeça em caso de queda de objetos."
-            },
-            {
-              tag: "Emergência",
-              title: "Botão de emergência",
-              text: "Trava energia, tração e hidráulica na hora."
-            },
-            {
-              tag: "Alerta",
-              title: "Buzina e sinalização",
-              text: "Buzina, giroflex e alarme de ré avisam pedestres."
-            },
-            {
-              tag: "Obrigatório",
-              title: "Cinto de segurança",
-              text: "Use o cinto em todos os deslocamentos."
-            },
-            {
-              tag: "Postura",
-              title: "Dentro da cabine",
-              text: "Mantenha o corpo sempre dentro do perímetro da cabine."
-            },
-            {
-              tag: "Proibido",
-              title: "Sem membros para fora",
-              text: "Não apoie o corpo na coluna nem coloque membros para fora.",
-              tone: "ban"
-            }
-          ],
-          transcript: "Sistemas de proteção e regras de proteção física. Nunca neutralize, altere ou opere com dispositivo de segurança desligado ou danificado. Verifique diariamente a grade de proteção superior, o botão de emergência, a buzina, o giroflex e o alarme de ré. O cinto é obrigatório em todos os deslocamentos. O corpo deve permanecer sempre dentro do perímetro da cabine. Não apoie o corpo na coluna nem coloque membros para fora."
-        },
-        {
-          id: "nr11-m7-condutas",
-          type: "video",
-          kicker: "Vídeo",
-          title: "Condutas Proibidas e Boas Práticas",
-          playerId: "panda-091b7c6a-4137-4eb7-94e1-aec929c970d5",
-          embed: "https://player-vz-d35edf2a-8e7.tv.pandavideo.com.br/embed/?v=091b7c6a-4137-4eb7-94e1-aec929c970d5",
-          transcript: "Vídeo. Condutas Proibidas e Boas Práticas. Segurança no Trabalho em Máquinas e Equipamentos. Assista ao vídeo sobre condutas proibidas e boas práticas. Avance quando concluir."
-        },
-        {
-          id: "nr11-m7-quiz-intro",
+          id: "nr05-m4-quiz",
           type: "quiz-intro",
-          title: "Missão NR 12 — Módulo 7",
-          body: "Responda <strong>3 perguntas</strong> sobre a NR 12. Acerte no mínimo <strong>2</strong> para concluir.",
-          count: 3,
-          minCorrect: 2,
-          transcript: "Missão NR 12 do módulo 7. Responda três perguntas sobre a NR 12. Acerte no mínimo duas para concluir."
+          icon: "⚖",
+          title: "Pode ou Não Pode · assédio e inclusão",
+          body: "Dez situações. Decida <strong>pode</strong> ou <strong>não pode</strong>. Acerte no mínimo <strong>8</strong>.",
+          count: 1,
+          minCorrect: 8,
+          transcript: "Pode ou Não Pode do módulo 4. Dez situações sobre assédio e inclusão. Decida se pode ou não pode. Acerte no mínimo oito."
         },
         {
-          id: "nr11-m7-q1",
-          type: "question",
-          question: "Para que serve a NR 12?",
-          image: "assets/fotos/p1m7.png",
-          imageAlt: "NR 12 — segurança em máquinas e equipamentos",
-          imageFit: "contain",
-          imagePosition: "center 18%",
-          alternatives: [
-            { text: "Organizar apenas o horário de almoço da equipe." },
-            { text: "Garantir segurança no trabalho com máquinas e equipamentos (empilhadeira/transpaleteira).", correct: true },
-            { text: "Dispensar o uso do cinto de segurança." }
+          id: "nr05-m4-pode",
+          type: "sort",
+          vf: true,
+          time: 100,
+          title: "Pode ou Não Pode",
+          body: "Leia o caso e escolha. Acerte no mínimo 8 de 10.",
+          minCorrect: 8,
+          left: { id: "nao", label: "Não pode", icon: "✕" },
+          right: { id: "pode", label: "Pode", icon: "✓" },
+          items: [
+            { text: "O líder cobra o cumprimento das metas da equipe, com respeito.", bin: "pode", hint: "Exigência profissional não é assédio moral." },
+            { text: "Um colega chama outro por um apelido pejorativo na frente da equipe.", bin: "nao", hint: "Apelido pejorativo caracteriza assédio moral." },
+            { text: "O chefe isola um colaborador para que ele não fale com os colegas.", bin: "nao", hint: "Isolar fisicamente a pessoa é assédio moral." },
+            { text: "A empresa usa ponto eletrônico para controlar a frequência.", bin: "pode", hint: "Controle de frequência não é meio de intimidação." },
+            { text: "O supervisor promete uma promoção em troca de um encontro.", bin: "nao", hint: "É assédio sexual por chantagem, crime do art. 216-A." },
+            { text: "Um colega manda piadas de conteúdo sexual no grupo da equipe.", bin: "nao", hint: "É assédio sexual por intimidação: cria um ambiente hostil." },
+            { text: "Quem não bateu a meta tem que pagar uma prenda ou fazer uma dancinha.", bin: "nao", hint: "Punição vexatória é assédio moral." },
+            { text: "Perguntar a um colega com deficiência qual é a melhor forma de ajudar.", bin: "pode", hint: "Sempre que quiser ajudar, pergunte como." },
+            { text: "Tratar a deficiência do colega como se fosse uma doença.", bin: "nao", hint: "Deficiência é uma condição, e não uma enfermidade." },
+            { text: "Presenciar um assédio e se oferecer como testemunha.", bin: "pode", hint: "Os colegas devem apoiar a vítima e se dispor a testemunhar." }
           ],
-          explanation: "A NR 12 define requisitos mínimos de segurança em máquinas e equipamentos.",
-          transcript: "Pergunta. Para que serve a NR 12? Opção 1: Organizar apenas o horário de almoço da equipe. Opção 2: Garantir segurança no trabalho com máquinas e equipamentos, empilhadeira ou transpaleteira. Opção 3: Dispensar o uso do cinto de segurança."
+          transcript: "Pode ou não pode. Cobrar metas com respeito pode. Apelido pejorativo, isolar, prenda vexatória, promoção em troca de encontro e piada sexual não podem. Ponto eletrônico para controlar a frequência pode. Perguntar como ajudar e testemunhar um assédio pode. Tratar deficiência como doença não pode."
         },
         {
-          id: "nr11-m7-q2",
-          type: "question",
-          question: "Qual é o primeiro dever de cada turno?",
-          image: "assets/fotos/p2m7.png",
-          imageAlt: "Inspeção do equipamento no início do turno",
-          imageFit: "contain",
-          imagePosition: "center 18%",
-          alternatives: [
-            { text: "Ligar o equipamento sem checklist para ganhar tempo." },
-            { text: "Inspecionar o equipamento completo antes de usar.", correct: true },
-            { text: "Deixar o colega inspecionar no seu lugar." }
-          ],
-          explanation: "Todo turno começa com inspeção completa do equipamento.",
-          transcript: "Pergunta. Qual é o primeiro dever de cada turno? Opção 1: Ligar o equipamento sem checklist para ganhar tempo. Opção 2: Inspecionar o equipamento completo antes de usar. Opção 3: Deixar o colega inspecionar no seu lugar."
+          id: "nr05-m4-v-fim",
+          type: "video",
+          kicker: "Vídeo",
+          title: "Encerramento",
+          duration: "cerca de 40 s",
+          scene: "O instrutor retoma a pergunta da abertura",
+          brief: "Volte à pergunta do começo: o que segurança significa para você? Leve a resposta para o dia a dia.",
+          transcript: "Parabéns. Você concluiu o treinamento da NR cinco, a CIPA. Viu como a comissão funciona, como reconhecer e controlar os riscos, investigar acidentes e combater o assédio. Agora, volte à pergunta do começo: o que segurança significa para você? Leve essa resposta para o dia a dia: observe, comunique e proponha melhorias."
         },
         {
-          id: "nr11-m7-q3",
-          type: "question",
-          question: "Qual risco existe na recarga da bateria?",
-          image: "assets/fotos/p3m7.png",
-          imageAlt: "Recarga de bateria da empilhadeira",
-          imageFit: "contain",
-          imagePosition: "center 18%",
-          alternatives: [
-            { text: "Nenhum risco elétrico relevante." },
-            { text: "Curto-circuito, aquecimento excessivo e gases tóxicos/inflamáveis.", correct: true },
-            { text: "Apenas o barulho do carregador." }
-          ],
-          explanation: "Na recarga há riscos elétricos e químicos; também existem riscos mecânicos e de atropelamento.",
-          transcript: "Pergunta. Qual risco existe na recarga da bateria? Opção 1: Nenhum risco elétrico relevante. Opção 2: Curto-circuito, aquecimento excessivo e gases tóxicos ou inflamáveis. Opção 3: Apenas o barulho do carregador."
-        },
-        {
-          id: "nr11-m7-final",
+          id: "nr05-m4-final",
           type: "finale",
           kicker: "Conclusão",
-          title: "Parabéns — treinamento concluído",
-          body: "Você concluiu o treinamento NR 11 — Empilhadeira Retrátil, com conteúdo complementar da NR 12. Continue aplicando a segurança no dia a dia.",
-          image: "assets/fotos/capafinal.png",
-          transcript: "Parabéns. Você concluiu o treinamento NR 11 Empilhadeira Retrátil, com conteúdo complementar da NR 12. Continue aplicando a segurança no dia a dia. A segurança é um direito de todos e um dever de cada um."
+          title: "Você concluiu a NR 05",
+          body: "A CIPA funciona quando cada pessoa observa, comunica e propõe melhorias. Leve para o dia a dia o que segurança significa para você.",
+          quote: "O que segurança significa para você?",
+          chips: ["CIPA", "Riscos", "Investigação", "Assédio e inclusão"],
+          image: "assets/fotos/capa.png",
+          transcript: "Parabéns. Você concluiu o treinamento da NR cinco, a CIPA. Observe, comunique e proponha melhorias. O que segurança significa para você?"
         }
       ]
     }

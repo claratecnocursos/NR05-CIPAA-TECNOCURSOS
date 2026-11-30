@@ -237,7 +237,7 @@
         </div>`;
 
     return `
-      <article class="qs-screen is-video has-player" data-qs-root data-type="video">
+      <article class="qs-screen is-video${live ? ' has-player' : ''}" data-qs-root data-type="video">
         <header class="qs-video-head">
           <span class="qs-video-pill">${esc(data.kicker || '🎥 Vídeo')}</span>
           <h2 class="qs-video-title">${esc(data.title || '')}</h2>

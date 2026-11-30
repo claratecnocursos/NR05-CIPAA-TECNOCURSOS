@@ -17,9 +17,9 @@
   // "100%" vira extenso para a voz não ler "por cento" errado.
   var HOME_TEXT = [
     'Segurança do Trabalho.',
-    'Intermediário. N R onze. Empilhadeira Retrátil.',
-    'Treinamento de capacitação e reciclagem em movimentação, armazenagem e manuseio de materiais com empilhadeira retrátil conforme N R onze. Inclui conteúdo complementar da N R doze.',
-    'Sete módulos completos.',
+    'N R cinco. CIPA. Comissão Interna de Prevenção de Acidentes e de Assédio.',
+    'Treinamento da N R cinco: como a CIPA funciona, como reconhecer e controlar os riscos, investigar acidentes e combater o assédio.',
+    'Quatro módulos completos.',
     'Toque em iniciar o treinamento.'
   ].join(' ');
 
@@ -58,6 +58,21 @@
       .replace(/\s*—\s*/g, ', ')
       .replace(/\bNR-20\b/g, 'N R vinte')
       .replace(/\bNR 20\b/g, 'N R vinte')
+      .replace(/\bNR-05\b/g, 'N R zero cinco')
+      .replace(/\bNR 05\b/g, 'N R zero cinco')
+      .replace(/\bNR-5\b/g, 'N R cinco')
+      .replace(/\bNR 5\b/g, 'N R cinco')
+      .replace(/\bCIPAA\b/g, 'C I P A')
+      .replace(/\bCIPA\b/g, 'C I P A')
+      .replace(/\bSESMT\b/g, 'S E S M T')
+      .replace(/\bSIPAT\b/g, 'S I P A T')
+      .replace(/\bPCMSO\b/g, 'P C M S O')
+      .replace(/\bPGR\b/g, 'P G R')
+      .replace(/\bLOTO\b/g, 'L O T O')
+      .replace(/\bDDS\b/g, 'D D S')
+      .replace(/\bEPC\b/g, 'E P C')
+      .replace(/\bCLT\b/g, 'C L T')
+      .replace(/\bINSS\b/g, 'I N S S')
       .replace(/\bNR-11\b/g, 'N R onze')
       .replace(/\bNR-33\b/g, 'N R trinta e três')
       .replace(/\bNR-18\b/g, 'N R dezoito')
@@ -299,8 +314,8 @@
   // o menu tem uma gravação por situação: qual módulo está liberado agora.
   // 0 significa que todos já foram concluídos.
   function menuAudioKey(nextModule, variant) {
-    if (!nextModule) return 'menu-nr11-done';
-    return 'menu-nr11-' + nextModule + '-' + (variant || 'start');
+    if (!nextModule) return 'menu-nr05-done';
+    return 'menu-nr05-' + nextModule + '-' + (variant || 'start');
   }
 
   var MODULE_NUMS = ['', 'um', 'dois', 'três', 'quatro', 'cinco', 'seis', 'sete'];
@@ -312,7 +327,7 @@
     var n = MODULE_NUMS[moduleId] || String(moduleId);
     var total = MODULE_NUMS[mods.length] || String(mods.length);
     var finished = variant === 'done' || variant === 'done-first';
-    var parts = ['N R onze. Empilhadeira Retrátil.'];
+    var parts = ['N R cinco. CIPA.'];
     if (finished) parts.push('Você finalizou os módulos. Toque para revisar o Módulo ' + n + '.');
     else if (variant === 'review') parts.push('Este módulo já foi concluído. Você pode revisá-lo quando quiser.');
     else parts.push('Um módulo por vez. Ao concluir, o próximo é liberado.');
@@ -327,7 +342,7 @@
   function buildMenuText(session, nextModule) {
     var mods = (session && session.modules) || [];
     var parts = [
-      'N R onze. Empilhadeira Retrátil.',
+      'N R cinco. CIPA.',
       'Um módulo por vez. Ao concluir, o próximo é liberado.'
     ];
     if (nextModule) {
@@ -347,7 +362,7 @@
   }
 
   return {
-    HOME_KEY: 'home-nr11',
+    HOME_KEY: 'home-nr05',
     stripHtml: stripHtml,
     clean: clean,
     buildCatalog: buildCatalog,
