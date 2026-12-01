@@ -704,17 +704,51 @@
       </article>`;
   }
 
+  var DEVICE_TONES = { verde: 1, vermelho: 1, marrom: 1, amarelo: 1, azul: 1 };
+  function deviceTone(tone) {
+    return tone && DEVICE_TONES[tone] ? tone : '';
+  }
+
+  function boardHTML(data) {
+    var phases = Array.isArray(data.phases) ? data.phases : [];
+    var title = esc(data.title || '');
+    if (data.accent) title = title.replace(esc(data.accent), '<em>' + esc(data.accent) + '</em>');
+    var tabs = phases.map(function (ph, i) {
+      return `<button type="button" class="qs-board-tab${i === 0 ? ' is-on is-seen' : ''}" data-qs-board="${i}" aria-pressed="${i === 0 ? 'true' : 'false'}">
+        <i>${i + 1}</i>
+        <span>
+          <b>${esc(ph.label || ph.title || '')}</b>
+          ${ph.hint ? `<small>${esc(ph.hint)}</small>` : ''}
+        </span>
+      </button>`;
+    }).join('');
+    return `
+      <article class="qs-screen is-content is-board" data-qs-root data-type="content">
+        <div class="qs-board">
+          <header class="qs-board-head">
+            ${data.kicker ? `<span class="qs-board-pill">${esc(data.kicker)}</span>` : ''}
+            <h2 class="qs-board-title">${title}</h2>
+          </header>
+          <div class="qs-board-tabs" role="tablist">${tabs}</div>
+          <div class="qs-board-stage" data-qs-board-stage></div>
+          <p class="qs-board-hint" data-qs-board-hint></p>
+        </div>
+      </article>`;
+  }
+
   function devicesHTML(data) {
     var items = Array.isArray(data.items) ? data.items : [];
     var first = items[0] || {};
     var title = esc(data.title || '');
     if (data.accent) title = title.replace(esc(data.accent), '<em>' + esc(data.accent) + '</em>');
-    var dots = items.map(function (_, i) {
-      return '<i class="qs-devices-dot' + (i === 0 ? ' is-on' : '') + '" data-qs-dev-dot="' + i + '"></i>';
+    var tone = deviceTone(first.tone);
+    var dots = items.map(function (it, i) {
+      var dotTone = deviceTone(it && it.tone);
+      return '<i class="qs-devices-dot' + (i === 0 ? ' is-on' : '') + (dotTone ? ' is-tone-' + dotTone : '') + '" data-qs-dev-dot="' + i + '"></i>';
     }).join('');
     return `
       <article class="qs-screen is-content is-devices" data-qs-root data-type="content">
-        <div class="qs-devices">
+        <div class="qs-devices${tone ? ' is-tone-' + tone : ''}" data-qs-dev-root>
           <header class="qs-devices-head">
             ${data.kicker ? `<span class="qs-devices-pill">${esc(data.kicker)}</span>` : ''}
             <h2 class="qs-devices-title">${title}</h2>
@@ -1095,7 +1129,68 @@
       </article>`;
   }
 
+  function casosHTML(data) {
+    var items = Array.isArray(data.items) ? data.items : [];
+    var rules = (Array.isArray(data.rules) ? data.rules : []).map(function (rule) {
+      return `<span>${esc(rule)}</span>`;
+    }).join('');
+    var cards = items.map(function (it, i) {
+      var off = it.off ? ' is-off' : '';
+      var n = it.n != null ? it.n : String(i + 1).padStart(2, '0');
+      return `<article class="qs-casos-card${off}">
+        <span class="qs-casos-n">${esc(n)}</span>
+        ${it.tag ? `<span class="qs-casos-tag">${esc(it.tag)}</span>` : ''}
+        <h3>${esc(it.title || '')}</h3>
+        ${it.text ? `<p>${esc(it.text)}</p>` : ''}
+      </article>`;
+    }).join('');
+    return `
+      <article class="qs-screen is-content is-casos" data-qs-root data-type="content">
+        <div class="qs-casos">
+          <header class="qs-casos-head">
+            ${data.kicker ? `<span class="qs-casos-pill">${esc(data.kicker)}</span>` : ''}
+            <h2 class="qs-casos-title">${esc(data.title || '')}</h2>
+            ${rules ? `<div class="qs-casos-rules">${rules}</div>` : ''}
+          </header>
+          <div class="qs-casos-grid count-${items.length}">${cards}</div>
+        </div>
+      </article>`;
+  }
+
+  function dicasHTML(data) {
+    var items = Array.isArray(data.items) ? data.items : [];
+    var picks = items.map(function (it, i) {
+      var n = String(it.n != null ? it.n : (i + 1)).padStart(2, '0');
+      return `<button type="button" class="qs-dicas-pick${i === 0 ? ' is-on is-seen' : ''}" data-qs-dica="${i}" aria-pressed="${i === 0 ? 'true' : 'false'}">
+        <i>${esc(n)}</i>
+        <b>${esc(it.title || '')}</b>
+      </button>`;
+    }).join('');
+    return `
+      <article class="qs-screen is-content is-dicas" data-qs-root data-type="content">
+        <div class="qs-dicas">
+          <header class="qs-dicas-head">
+            ${data.kicker ? `<span class="qs-dicas-pill">${esc(data.kicker)}</span>` : ''}
+            <h2 class="qs-dicas-title">${esc(data.title || '')}</h2>
+          </header>
+          <div class="qs-dicas-picks">${picks}</div>
+          <article class="qs-dicas-stage" data-qs-dicas-stage>
+            <span class="qs-dicas-big" data-qs-dicas-n></span>
+            <h3 data-qs-dicas-title></h3>
+            <p data-qs-dicas-text></p>
+          </article>
+          <p class="qs-dicas-hint" data-qs-dicas-hint></p>
+        </div>
+      </article>`;
+  }
+
   function contentHTML(data) {
+    if (data.layout === 'casos') {
+      return casosHTML(data);
+    }
+    if (data.layout === 'dicas') {
+      return dicasHTML(data);
+    }
     if (data.layout === 'idcard') {
       return idcardHTML(data);
     }
@@ -1113,6 +1208,9 @@
     }
     if (data.layout === 'bans') {
       return bansHTML(data);
+    }
+    if (data.layout === 'board') {
+      return boardHTML(data);
     }
     if (data.layout === 'devices') {
       return devicesHTML(data);
@@ -1850,7 +1948,11 @@
     this.el.addEventListener('click', this._onClick);
 
     var lockedVideo = type === 'video' && !!(this.data.embed || this.data.panda || this.data.video);
-    var stepSequence = type === 'content' && !!(this.data && Array.isArray(this.data.items) && this.data.items.length && (this.data.steps || this.data.layout === 'devices' || this.data.layout === 'fontes'));
+    var stepSequence = type === 'content' && !!(this.data && (
+      (Array.isArray(this.data.items) && this.data.items.length && (this.data.steps || this.data.layout === 'devices' || this.data.layout === 'fontes')) ||
+      (this.data.layout === 'board' && Array.isArray(this.data.phases) && this.data.phases.length) ||
+      (this.data.layout === 'dicas' && Array.isArray(this.data.items) && this.data.items.length)
+    ));
     var gated = type === 'question' || type === 'order' || type === 'match' || type === 'sort' || type === 'console' || type === 'reflect' || type === 'compare' || lockedVideo || stepSequence;
     if (!gated) this.state.answered = true;
 
@@ -1865,6 +1967,8 @@
     if (type === 'console') this._bindConsole();
     if (type === 'content' && this.data && this.data.steps && Array.isArray(this.data.items) && this.data.items.length) this._bindSteps();
     if (type === 'content' && this.data && this.data.layout === 'devices') this._bindDevices();
+    if (type === 'content' && this.data && this.data.layout === 'board') this._bindBoard();
+    if (type === 'content' && this.data && this.data.layout === 'dicas') this._bindDicas();
     if (type === 'content' && this.data && this.data.layout === 'fontes') this._bindFontes();
     if (type === 'content' && this.data && this.data.links) this._bindHazard();
     if (type === 'content' && this.data && this.data.layout === 'qualify') this._bindQualify();
@@ -2678,6 +2782,118 @@
     });
   };
 
+  QuestionScreen.prototype._bindDicas = function () {
+    var self = this;
+    var items = (this.data && this.data.items) || [];
+    var picks = this.el.querySelectorAll('[data-qs-dica]');
+    var stage = this.el.querySelector('[data-qs-dicas-stage]');
+    var elN = this.el.querySelector('[data-qs-dicas-n]');
+    var elTitle = this.el.querySelector('[data-qs-dicas-title]');
+    var elText = this.el.querySelector('[data-qs-dicas-text]');
+    var hint = this.el.querySelector('[data-qs-dicas-hint]');
+    var seen = {};
+    var current = -1;
+
+    function paint(i) {
+      if (i < 0 || i >= items.length || i === current) return;
+      current = i;
+      seen[i] = true;
+      var it = items[i] || {};
+      var n = String(it.n != null ? it.n : (i + 1)).padStart(2, '0');
+      picks.forEach(function (pick, k) {
+        var on = k === i;
+        pick.classList.toggle('is-on', on);
+        pick.classList.toggle('is-seen', !!seen[k]);
+        pick.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      if (elN) elN.textContent = n;
+      if (elTitle) elTitle.textContent = it.title || '';
+      if (elText) elText.textContent = it.text || '';
+      if (stage) {
+        stage.classList.remove('is-in');
+        void stage.offsetWidth;
+        stage.classList.add('is-in');
+      }
+      var nSeen = Object.keys(seen).length;
+      var done = nSeen >= items.length;
+      if (hint) {
+        hint.textContent = done
+          ? 'As cinco dicas estão abertas. Pode seguir.'
+          : nSeen + ' de ' + items.length + ' dicas abertas';
+      }
+      if (done && !self.state.answered) self._complete({ kind: 'dicas' });
+    }
+
+    picks.forEach(function (pick) {
+      pick.addEventListener('click', function () {
+        var i = Number(pick.getAttribute('data-qs-dica'));
+        if (i === current) return;
+        paint(i);
+        beep('click');
+      });
+    });
+    paint(0);
+  };
+
+  QuestionScreen.prototype._bindBoard = function () {
+    var self = this;
+    var phases = (this.data && this.data.phases) || [];
+    var tabs = this.el.querySelectorAll('[data-qs-board]');
+    var stage = this.el.querySelector('[data-qs-board-stage]');
+    var hint = this.el.querySelector('[data-qs-board-hint]');
+    var seen = {};
+    var current = -1;
+
+    function cardsHTML(phase, phaseIndex) {
+      var items = (phase && phase.items) || [];
+      return items.map(function (it, k) {
+        var n = it.n != null ? it.n : (phaseIndex * 3 + k + 1);
+        return `<article class="qs-board-card" style="--d:${k}">
+          <span class="qs-board-num">${esc(String(n).padStart(2, '0'))}</span>
+          <h3>${esc(it.title || '')}</h3>
+          <p>${esc(it.text || '')}</p>
+        </article>`;
+      }).join('');
+    }
+
+    function paint(i) {
+      if (i < 0 || i >= phases.length || i === current) return;
+      current = i;
+      seen[i] = true;
+      var phase = phases[i] || {};
+      tabs.forEach(function (tab, k) {
+        var on = k === i;
+        tab.classList.toggle('is-on', on);
+        tab.classList.toggle('is-seen', !!seen[k]);
+        tab.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      if (stage) {
+        stage.innerHTML = cardsHTML(phase, i);
+        stage.classList.remove('is-in');
+        void stage.offsetWidth;
+        stage.classList.add('is-in');
+      }
+      var nSeen = Object.keys(seen).length;
+      var done = nSeen >= phases.length;
+      if (hint) {
+        hint.textContent = done
+          ? 'As três etapas estão abertas. Pode seguir.'
+          : nSeen + ' de ' + phases.length + ' etapas abertas';
+      }
+      if (done && !self.state.answered) self._complete({ kind: 'board' });
+    }
+
+    tabs.forEach(function (tab) {
+      tab.addEventListener('click', function () {
+        var i = Number(tab.getAttribute('data-qs-board'));
+        if (i === current) return;
+        paint(i);
+        beep('click');
+      });
+    });
+    paint(0);
+  };
+
   QuestionScreen.prototype._bindDevices = function () {
     var self = this;
     var items = (this.data && this.data.items) || [];
@@ -2688,6 +2904,7 @@
     var step = this.el.querySelector('[data-qs-dev-step]');
     var bar = this.el.querySelector('[data-qs-dev-bar]');
     var card = this.el.querySelector('[data-qs-dev-card]');
+    var root = this.el.querySelector('[data-qs-dev-root]');
     var prev = this.el.querySelector('[data-qs-dev-prev]');
     var next = this.el.querySelector('[data-qs-dev-next]');
     var dots = Array.prototype.slice.call(this.el.querySelectorAll('.qs-devices-dot'));
@@ -2704,6 +2921,12 @@
       if (bar) bar.style.width = (total ? ((i + 1) / total) * 100 : 100) + '%';
       if (prev) prev.disabled = i <= 0;
       if (next) next.disabled = i >= total - 1;
+      if (root) {
+        ['verde', 'vermelho', 'marrom', 'amarelo', 'azul'].forEach(function (tone) {
+          root.classList.remove('is-tone-' + tone);
+        });
+        if (deviceTone(it.tone)) root.classList.add('is-tone-' + deviceTone(it.tone));
+      }
       if (card) {
         card.classList.remove('is-pulse');
         void card.offsetWidth;
@@ -2812,20 +3035,28 @@
 
   QuestionScreen.prototype._bindOrder = function () {
     var self = this;
+    var items = this.data.items || [];
+    var expected = items.slice().sort(function (a, b) { return a.rank - b.rank; }).map(function (it) { return it.key; });
     this._seqTapped = [];
     this.el.querySelectorAll('[data-qs-seq]').forEach(function (btn) {
       btn.addEventListener('click', function () {
-        if (self.state.answered || btn.classList.contains('is-picked')) return;
-        beep('click');
+        if (self.state.answered || btn.classList.contains('is-picked') || btn.classList.contains('is-wrong')) return;
         var key = btn.getAttribute('data-qs-seq');
+        var badge = btn.querySelector('.qs-seq-badge');
+        if (key !== expected[self._seqTapped.length]) {
+          beep('nok');
+          btn.classList.add('is-wrong');
+          if (badge) badge.textContent = '';
+          setTimeout(function () { btn.classList.remove('is-wrong'); }, 450);
+          return;
+        }
+        beep('click');
         self._seqTapped.push(key);
         btn.classList.add('is-picked');
-        var badge = btn.querySelector('.qs-seq-badge');
         if (badge) badge.textContent = String(self._seqTapped.length);
         var prog = self.el.querySelector('[data-qs-seq-progress]');
-        var total = (self.data.items || []).length;
-        if (prog) prog.textContent = self._seqTapped.length + ' de ' + total + ' selecionados';
-        if (self._seqTapped.length >= total) self._finishOrder(false);
+        if (prog) prog.textContent = self._seqTapped.length + ' de ' + expected.length + ' selecionados';
+        if (self._seqTapped.length >= expected.length) self._finishOrder(false);
       });
     });
   };
@@ -2859,15 +3090,23 @@
     if (!correct && !timedOut) {
       setTimeout(function () {
         if (self.state.answered) return;
-        self._seqTapped = [];
+        var keep = 0;
+        while (keep < tapped.length && tapped[keep] === expected[keep]) keep += 1;
+        self._seqTapped = tapped.slice(0, keep);
         self.el.querySelectorAll('[data-qs-seq]').forEach(function (c) {
-          c.classList.remove('is-picked');
-          c.style.pointerEvents = '';
+          var at = self._seqTapped.indexOf(c.getAttribute('data-qs-seq'));
           var badge = c.querySelector('.qs-seq-badge');
-          if (badge) badge.textContent = '';
+          if (at >= 0) {
+            c.classList.add('is-picked');
+            if (badge) badge.textContent = String(at + 1);
+          } else {
+            c.classList.remove('is-picked', 'is-wrong');
+            c.style.pointerEvents = '';
+            if (badge) badge.textContent = '';
+          }
         });
         var prog = self.el.querySelector('[data-qs-seq-progress]');
-        if (prog) prog.textContent = '0 de ' + items.length + ' selecionados';
+        if (prog) prog.textContent = keep + ' de ' + items.length + ' selecionados';
         if (fb) fb.hidden = true;
       }, 1400);
       return;

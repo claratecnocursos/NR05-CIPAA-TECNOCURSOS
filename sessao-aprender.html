@@ -6,7 +6,7 @@
   <meta name="referrer" content="no-referrer">
   <title>NR 05 — CIPA — TecnoCursos</title>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="question-screen.css?v=nr05-bg-navy">
+  <link rel="stylesheet" href="question-screen.css?v=nr05-m4-dicas">
   <style>
     html, body { margin: 0; height: 100%; overflow: hidden; }
   </style>
@@ -22,7 +22,7 @@
     <!-- Capa (igual à referência) -->
     <section class="qs-home" id="home" aria-label="Abertura do treinamento">
       <div class="qs-home-photo" aria-hidden="true">
-        <img class="qs-home-photo-img" id="homePhotoImg" src="img/BACKGROUND.png" alt="">
+        <img class="qs-home-photo-img" id="homePhotoImg" src="assets/fotos/capa.png" alt="">
         <div class="qs-home-veil"></div>
       </div>
       <div class="qs-home-inner">
@@ -60,7 +60,7 @@
       </div>
       <div class="qs-wave" aria-hidden="true">
         <svg viewBox="0 0 1440 100" preserveAspectRatio="none">
-            <path d="M0,55 C480,10 960,90 1440,40 L1440,100 L0,100 Z" fill="rgba(0, 187, 249, 0.07)" />
+            <path d="M0,55 C480,10 960,90 1440,40 L1440,100 L0,100 Z" fill="rgba(26, 44, 255, 0.07)" />
         </svg>
       </div>
     </section>
@@ -167,8 +167,8 @@
 
   <audio id="bg-music" loop preload="metadata" aria-hidden="true"></audio>
 
-  <script src="question-screen-data.js?v=nr05-m1-vf4"></script>
-  <script src="question-screen.js?v=nr05-cipa-1"></script>
+  <script src="question-screen-data.js?v=nr05-capafinal"></script>
+  <script src="question-screen.js?v=nr05-m4-dicas"></script>
   <script src="narration-text-qs.js?v=nr05-cipa-1"></script>
   <script src="narration-qs.js?v=nr05-cipa-1"></script>
   <script>
@@ -247,7 +247,10 @@
   // ficha com sequência de fotos: a seta só libera depois de ver todas.
   // Um array "steps" de conteúdo estático não entra aqui.
   function isStepsGate(s) {
-    if (!s || s.type !== 'content' || !Array.isArray(s.items) || !s.items.length) return false;
+    if (!s || s.type !== 'content') return false;
+    if (s.layout === 'board' && Array.isArray(s.phases) && s.phases.length) return true;
+    if (s.layout === 'dicas' && Array.isArray(s.items) && s.items.length) return true;
+    if (!Array.isArray(s.items) || !s.items.length) return false;
     return !!(s.steps || s.layout === 'devices' || s.layout === 'fontes');
   }
   // vídeo com player: só libera o avanço faltando ~8s para o fim
