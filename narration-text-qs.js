@@ -17,8 +17,8 @@
   // "100%" vira extenso para a voz não ler "por cento" errado.
   var HOME_TEXT = [
     'Segurança do Trabalho.',
-    'N R cinco. CIPA. Comissão Interna de Prevenção de Acidentes e de Assédio.',
-    'Treinamento da N R cinco: como a CIPA funciona, como reconhecer e controlar os riscos, investigar acidentes e combater o assédio.',
+    'N R cinco. cipa. Comissão Interna de Prevenção de Acidentes e de Assédio.',
+    'Treinamento da N R cinco: como a cipa funciona, como reconhecer e controlar os riscos, investigar acidentes e combater o assédio.',
     'Quatro módulos completos.',
     'Toque em iniciar o treinamento.'
   ].join(' ');
@@ -62,8 +62,8 @@
       .replace(/\bNR 05\b/g, 'N R zero cinco')
       .replace(/\bNR-5\b/g, 'N R cinco')
       .replace(/\bNR 5\b/g, 'N R cinco')
-      .replace(/\bCIPAA\b/g, 'C I P A')
-      .replace(/\bCIPA\b/g, 'C I P A')
+      .replace(/\bCIPAA\b/gi, 'cipa')
+      .replace(/\bCIPA\b/gi, 'cipa')
       .replace(/\bSESMT\b/g, 'S E S M T')
       .replace(/\bSIPAT\b/g, 'S I P A T')
       .replace(/\bPCMSO\b/g, 'P C M S O')
@@ -243,16 +243,15 @@
 
   function buildScreenText(screen) {
     if (!screen) return '';
-    if (screen.transcript) return clean(stripHtml(screen.transcript));
     var parts = [];
 
-    // vídeo: só anuncia o que vem. O conteúdo quem narra é o próprio vídeo.
+    // vídeo: só avisa o nome. O áudio do próprio vídeo já explica o conteúdo.
     if (screen.type === 'video') {
-      parts.push((clean(screen.kicker) || 'Vídeo') + '.');
-      if (screen.title) parts.push(clean(screen.title) + '.');
-      parts.push('Assista ao vídeo para avançar.');
-      return joinParts(parts);
+      var nome = clean(screen.title) || 'desta tela';
+      return 'Assista ao vídeo ' + nome + ' para avançar para a próxima página.';
     }
+
+    if (screen.transcript) return clean(stripHtml(screen.transcript));
 
     /* Pergunta: enunciado e opções na mesma ordem da tela. A explicação fica
        de fora — ela só aparece depois de responder e entregaria a resposta. */
@@ -327,7 +326,7 @@
     var n = MODULE_NUMS[moduleId] || String(moduleId);
     var total = MODULE_NUMS[mods.length] || String(mods.length);
     var finished = variant === 'done' || variant === 'done-first';
-    var parts = ['N R cinco. CIPA.'];
+    var parts = ['N R cinco. cipa.'];
     if (finished) parts.push('Você finalizou os módulos. Toque para revisar o Módulo ' + n + '.');
     else if (variant === 'review') parts.push('Este módulo já foi concluído. Você pode revisá-lo quando quiser.');
     else parts.push('Um módulo por vez. Ao concluir, o próximo é liberado.');
@@ -342,7 +341,7 @@
   function buildMenuText(session, nextModule) {
     var mods = (session && session.modules) || [];
     var parts = [
-      'N R cinco. CIPA.',
+      'N R cinco. cipa.',
       'Um módulo por vez. Ao concluir, o próximo é liberado.'
     ];
     if (nextModule) {
